@@ -1,0 +1,23 @@
+consensus_reached: false
+review_status: seed_unreviewed
+current_series_version: v0.1-seed
+last_run_date: null
+consecutive_clean_runs: 0
+open_p0_flaws: null
+open_p1_flaws: null
+open_p2_notes: null
+latest_pdf: build/main_series.pdf
+rtp_target: "96.20%"
+math_status: DESIGN_TARGET_NOT_CERTIFIED
+volatility_default: Low to Medium
+remote: https://github.com/InfinityInsightsAB/Slot-Game-Series.git
+owner_constraints:
+  - Build a connected five-game slot series.
+  - Make the series highly researched and commercially strong.
+  - Use broad market research for art, theme, titles, story, and mechanics.
+  - Do not copy Fantasma style; use Fantasma only as a light benchmark for polished mobile-first, not-super-high-volatility games.
+  - Keep volatility mostly low-to-mid.
+  - Assume 96.20% RTP for every game and include RTP breakdown tables.
+  - Make the series recognizable but let each game live in its own world.
+  - Human-readable docs must be LaTeX/PDF.
+  - Agent files may be Markdown.

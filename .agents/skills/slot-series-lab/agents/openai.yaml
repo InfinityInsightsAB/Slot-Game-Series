@@ -1,0 +1,7 @@
+interface:
+  display_name: "Slot Series Lab"
+  short_description: "Daily six-agent research, critique, math review, and PDF updating for a connected slot series."
+  default_prompt: "Use $slot-series-lab to run the two-round daily review for the five-game slot series."
+
+policy:
+  allow_implicit_invocation: true

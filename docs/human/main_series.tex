@@ -1,0 +1,392 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+
+\title{Slot Series Lab\\Main Series Document}
+\author{Infinity Insights AB}
+\date{Seed version v0.1 -- 2026-06-03}
+
+\newcommand{\status}{\texttt{DESIGN\_TARGET\_NOT\_CERTIFIED}}
+\newcommand{\rtptarget}{96.20\%}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Executive Summary}
+
+This project designs a connected five-game online slot series called \textbf{Vaultline: The Five Signal Cities}. The creative direction is broad-market original. Fantasma Games is used only as a light benchmark for polished, mobile-readable, generally not-super-high-volatility slot design, not as an art or theme target. Public Fantasma pages and partner pages are listed in the project source manifest for that limited benchmark purpose.\footnote{\url{https://www.fantasmagames.com/}}\footnote{\url{https://igaming.lnw.com/studios/fantasma/}}
+
+The shared series promise is simple: each game takes place in a different adult-coded ``signal city'' connected by a hidden luxury transit network called the Vaultline. Each title has its own world and main verb, but all five use a recognizable Signal Key, city-stamp logo frame, and clear math-first feature design.
+
+Every game currently assumes an RTP target of \rtptarget{} and is marked \status{}. No math in this document is certified. The tables are concept allocations intended to shape game feel, feature pacing, and agent debate.
+
+\section{Owner Constraints}
+
+\begin{itemize}
+  \item Build five connected but distinct games.
+  \item Make the series heavily researched and commercially strong.
+  \item Use broad market research for art, theme, title, story, and mechanics.
+  \item Do not copy Fantasma style. Use Fantasma only as a light benchmark for polished, approachable volatility.
+  \item Keep volatility mostly Low, Low-Medium, or Medium.
+  \item Allow one higher-volatility exception only if all six agents justify it with evidence.
+  \item Use \rtptarget{} RTP target for every game.
+  \item Include an RTP breakdown table for every game.
+  \item Human-readable files must be LaTeX and PDF where possible.
+\end{itemize}
+
+\section{Research Position}
+
+The project starts from three research rules:
+
+\begin{enumerate}
+  \item Use official provider, partner, regulator, and public market sources before making factual claims.
+  \item Never fake testing. Label every source observation correctly.
+  \item Do not use real-money gambling research, account creation, deposits, affiliate links, promo codes, VPN/offshore access, or gambling instructions.
+\end{enumerate}
+
+Compliance review is concept-level only. Regulator sources such as UKGC remote technical standards, UKGC feature buy-in warnings, ASA child-appeal guidance, Swedish responsible-gambling guidance, and MGA player-protection material are included in the seed source manifest.\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/3-remote-gambling-and-software-technical-standards}}\footnote{\url{https://www.gamblingcommission.gov.uk/news/article/games-warning-for-online-operators}}\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}}\footnote{\url{https://www2.spelinspektionen.se/en/rules-and-regulation/eng-spelansvar-omsorgsplikt/}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}
+
+\section{Series Pillars}
+
+\begin{description}
+  \item[Connected but distinct:] every game is a different signal city on the Vaultline.
+  \item[Math-first feeling:] feature cycles and RTP weights are designed before final feature copy.
+  \item[Readable mobile play:] one main meter or tracker per game, clear feature verbs, and short anticipation loops.
+  \item[Adult-coded worlds:] cinematic city fantasy, nightlife, architecture, transit, markets, circuits, and gardens instead of toy-like or child-directed framing.
+  \item[Approachable volatility:] base games should have meaningful texture; the series should not rely on rare dead-spins-to-huge-bonus pacing.
+\end{description}
+
+\section{Shared Story And Title System}
+
+The umbrella is \textbf{Vaultline: The Five Signal Cities}. The Vaultline is a hidden transit route that appears only when five Signal Keys are awakened. Each city uses the same stamp-like logo frame and a Signal Key symbol, but the city, music, palette, symbols, feature language, and mechanic verb change.
+
+The title format is:
+
+\begin{center}
+\textbf{Vaultline: [City Name]}
+\end{center}
+
+The seed names are:
+
+\begin{enumerate}
+  \item \textbf{Vaultline: Neon Harbor}
+  \item \textbf{Vaultline: Ember Station}
+  \item \textbf{Vaultline: Moon Circuit}
+  \item \textbf{Vaultline: Tide Exchange}
+  \item \textbf{Vaultline: Crown Garden}
+\end{enumerate}
+
+\section{Math And RTP Table Rules}
+
+Each table must total \rtptarget{}. The RTP column is contribution to total RTP. Cycle is expected feature frequency. Value is average value per occurrence in bet multiples.
+
+\[
+\mathrm{Average\ Value} = \mathrm{RTP\ Contribution\ As\ Decimal} \times \mathrm{Cycle}
+\]
+
+For example, 12.00\% RTP at a 1 in 200 cycle implies an average value of 24.0x. Feature RTP should exclude normal line or ways wins unless interaction cannot be separated. If interactions cannot be separated, the table must include an interaction reserve row.
+
+\section{Game 1: Vaultline: Neon Harbor}
+
+\subsection{Overview}
+
+Neon Harbor is the accessible opener. It is a Low-Medium volatility game about a night harbor where signal buoys, luxury cargo, and light trails reveal the first Signal Key.
+
+\subsection{Theme}
+
+Adult-coded neon marina, glass terminals, cargo lifts, rain-slick streets, and reflective water. The tone is premium travel and city nightlife, not pirates or cartoon docks.
+
+\subsection{Detailed Game Description}
+
+The player collects Signal Buoys in the base game. Each collect advances the Harbor Beacon by one step. A full beacon triggers a low-pressure respin event. Free Spins are entered through Signal Key scatters and add a steady Beacon Multiplier that grows in readable steps.
+
+\subsection{Core Mechanics}
+
+\begin{itemize}
+  \item 5x4 ways layout.
+  \item Signal Buoy collect meter with five steps.
+  \item Harbor Hold Respins with locked buoy prizes.
+  \item Free Spins with Beacon Multiplier from x1 to x5.
+\end{itemize}
+
+\subsection{Math Targets}
+
+RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Low-Medium.
+
+\begin{longtable}{p{0.24\textwidth} p{0.14\textwidth} p{0.18\textwidth} p{0.16\textwidth} p{0.20\textwidth}}
+\toprule
+Type & RTP & Cycle & Value & Note \\
+\midrule
+Line/Ways Wins & 70.50\% & Every spin & Base texture & Frequent small and medium wins. \\
+Signal Buoy Collects & 6.20\% & 1 in 80 & 4.96x & Meter value excluding base wins. \\
+Harbor Hold Respins & 8.50\% & 1 in 145 & 12.33x & Locked buoy prize event. \\
+Free Spins & 11.00\% & 1 in 220 & 24.20x & Beacon Multiplier climax. \\
+\midrule
+Total & 96.20\% & -- & -- & Concept target only. \\
+\bottomrule
+\end{longtable}
+
+\subsection{UX Targets}
+
+One visible beacon meter, high symbol contrast, and no more than five meter steps. The opener must teach the series language quickly.
+
+\subsection{Risks}
+
+Could feel too safe if the base game lacks surprise. Round 1 agents must test whether the harbor world is commercially strong enough.
+
+\section{Game 2: Vaultline: Ember Station}
+
+\subsection{Overview}
+
+Ember Station is a Medium volatility game set in a volcanic rail terminal where signal trains pass through heated tunnels. The main verb is \textbf{charge}.
+
+\subsection{Theme}
+
+Industrial luxury rail station, obsidian platforms, molten signal rails, brass machinery, and evening commuter energy. Avoid god/forge cloning and avoid fire-myth cliches.
+
+\subsection{Detailed Game Description}
+
+Spark Tickets land in the base game and charge the Station Gauge. Charged reels can add expanding wild rails for one spin. The main respin feature locks charged symbols. Free Spins use a Route Heat ladder that increases the chance of wild rail upgrades.
+
+\subsection{Core Mechanics}
+
+\begin{itemize}
+  \item 5x3 plus slim signal reel.
+  \item Spark Ticket collect.
+  \item Charged Rail Respins.
+  \item Free Spins with Route Heat ladder.
+\end{itemize}
+
+\subsection{Math Targets}
+
+RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Medium.
+
+\begin{longtable}{p{0.24\textwidth} p{0.14\textwidth} p{0.18\textwidth} p{0.16\textwidth} p{0.20\textwidth}}
+\toprule
+Type & RTP & Cycle & Value & Note \\
+\midrule
+Line/Ways Wins & 66.00\% & Every spin & Base texture & Medium base contribution. \\
+Spark Ticket Charges & 7.00\% & 1 in 70 & 4.90x & One-spin charged rail value. \\
+Charged Rail Respins & 10.20\% & 1 in 155 & 15.81x & Main respin feature. \\
+Free Spins & 13.00\% & 1 in 240 & 31.20x & Route Heat ladder value. \\
+\midrule
+Total & 96.20\% & -- & -- & Concept target only. \\
+\bottomrule
+\end{longtable}
+
+\subsection{UX Targets}
+
+The signal reel must be readable at mobile size. The player should understand: collect tickets, charge rails, unlock route heat.
+
+\subsection{Risks}
+
+Fire/rail could feel niche or too industrial. Agents must test whether art can remain premium and broad.
+
+\section{Game 3: Vaultline: Moon Circuit}
+
+\subsection{Overview}
+
+Moon Circuit is a Low-Medium volatility racing-night game where the Signal Key is won through clean movement, lane changes, and lap multipliers.
+
+\subsection{Theme}
+
+Lunar rooftop circuit, chrome road lines, city skyline, driver silhouettes, and signal towers. The game must avoid toy cars, cartoons, and youth racing cues.
+
+\subsection{Detailed Game Description}
+
+Drift Wilds move one position after wins. Lap Markers collect toward a Circuit Lap meter. Free Spins keep the track active and award a lap multiplier that grows in small, readable increments.
+
+\subsection{Core Mechanics}
+
+\begin{itemize}
+  \item 5x4 ways layout.
+  \item Moving Drift Wilds.
+  \item Lap Marker collect meter.
+  \item Free Spins with lap multiplier.
+\end{itemize}
+
+\subsection{Math Targets}
+
+RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Low-Medium.
+
+\begin{longtable}{p{0.24\textwidth} p{0.14\textwidth} p{0.18\textwidth} p{0.16\textwidth} p{0.20\textwidth}}
+\toprule
+Type & RTP & Cycle & Value & Note \\
+\midrule
+Line/Ways Wins & 73.40\% & Every spin & Base texture & Highest base texture in seed set. \\
+Drift Wild Movement & 5.00\% & 1 in 60 & 3.00x & Frequent movement value. \\
+Lap Multiplier Events & 6.80\% & 1 in 130 & 8.84x & Visible lap progression. \\
+Free Spins & 11.00\% & 1 in 260 & 28.60x & Lower frequency, controlled value. \\
+\midrule
+Total & 96.20\% & -- & -- & Concept target only. \\
+\bottomrule
+\end{longtable}
+
+\subsection{UX Targets}
+
+Movement must be obvious without slowing every spin. Lap progress should fit in one small track UI.
+
+\subsection{Risks}
+
+Racing themes can skew young. Art and copy must remain adult-coded.
+
+\section{Game 4: Vaultline: Tide Exchange}
+
+\subsection{Overview}
+
+Tide Exchange is a Medium volatility game set in an underwater financial exchange where pearl keys open vault chambers.
+
+\subsection{Theme}
+
+Glass-domed ocean exchange, pearl tickers, deep-sea elevators, and premium vault architecture. Avoid mermaid leads and avoid generic treasure-chest fantasy.
+
+\subsection{Detailed Game Description}
+
+Pearl Keys collect in the base game and open chamber locks. Chamber Respins reveal prize panels. Free Spins start with a chamber map where locked pearls can open extra multipliers or wild positions.
+
+\subsection{Core Mechanics}
+
+\begin{itemize}
+  \item 6x4 ways layout.
+  \item Pearl Key collection.
+  \item Chamber Respins.
+  \item Free Spins with chamber map modifiers.
+\end{itemize}
+
+\subsection{Math Targets}
+
+RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Medium.
+
+\begin{longtable}{p{0.24\textwidth} p{0.14\textwidth} p{0.18\textwidth} p{0.16\textwidth} p{0.20\textwidth}}
+\toprule
+Type & RTP & Cycle & Value & Note \\
+\midrule
+Line/Ways Wins & 67.50\% & Every spin & Base texture & Balanced base game. \\
+Pearl Key Collects & 7.70\% & 1 in 75 & 5.78x & Key progress and small reveals. \\
+Chamber Respins & 9.50\% & 1 in 170 & 16.15x & Main chamber event. \\
+Free Spins & 11.50\% & 1 in 245 & 28.18x & Chamber map value. \\
+\midrule
+Total & 96.20\% & -- & -- & Concept target only. \\
+\bottomrule
+\end{longtable}
+
+\subsection{UX Targets}
+
+Pearl keys must have a direct visual promise: collect keys, open chambers. No hidden economy system.
+
+\subsection{Risks}
+
+Underwater treasure is common. Agents must prove the exchange/vault framing is distinct enough.
+
+\section{Game 5: Vaultline: Crown Garden}
+
+\subsection{Overview}
+
+Crown Garden is the series finale. It is a Medium volatility game where the five Signal Keys bloom in a royal rooftop garden above the Vaultline terminal.
+
+\subsection{Theme}
+
+Adult-coded rooftop garden, crown glasshouse, night skyline, gem flowers, architectural vines, and formal gala energy. Avoid fairy-tale nursery or cute garden framing.
+
+\subsection{Detailed Game Description}
+
+City Stamps from the prior worlds appear as simple cameo modifiers. Only one cameo modifier can be active at a time. The main Garden Bloom meter unlocks Signal Respins. Free Spins activate the Five Key Bloom, where one city modifier is chosen per spin.
+
+\subsection{Core Mechanics}
+
+\begin{itemize}
+  \item 6x4 ways layout.
+  \item Garden Bloom meter.
+  \item One active cameo modifier at a time.
+  \item Five Key Free Spins with controlled modifier rotation.
+\end{itemize}
+
+\subsection{Math Targets}
+
+RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Medium.
+
+\begin{longtable}{p{0.24\textwidth} p{0.14\textwidth} p{0.18\textwidth} p{0.16\textwidth} p{0.20\textwidth}}
+\toprule
+Type & RTP & Cycle & Value & Note \\
+\midrule
+Line/Ways Wins & 64.80\% & Every spin & Base texture & Lower base RTP, still not dead. \\
+City Cameo Modifiers & 8.40\% & 1 in 90 & 7.56x & One simple modifier at a time. \\
+Signal Respins & 9.80\% & 1 in 170 & 16.66x & Main bloom respin event. \\
+Free Spins & 13.20\% & 1 in 260 & 34.32x & Five Key Bloom climax. \\
+\midrule
+Total & 96.20\% & -- & -- & Concept target only. \\
+\bottomrule
+\end{longtable}
+
+\subsection{UX Targets}
+
+The finale must work for a new player. Prior-game references are visual rewards, not required knowledge.
+
+\subsection{Risks}
+
+The finale can easily become feature bloat. Round 2 audit must reject more than one active modifier at a time unless all agents agree the UI remains clear.
+
+\section{Cross-Series Progression And Recognition}
+
+The shared elements are:
+
+\begin{itemize}
+  \item Vaultline prefix.
+  \item City-stamp logo frame.
+  \item Signal Key high symbol or scatter family.
+  \item One main visible meter or tracker.
+  \item RTP table discipline across all titles.
+\end{itemize}
+
+The elements that must change by game are:
+
+\begin{itemize}
+  \item City world.
+  \item Main verb.
+  \item Feature presentation.
+  \item Color palette.
+  \item Sound palette.
+  \item Symbol hierarchy.
+\end{itemize}
+
+\section{Feature And Mobile UX Philosophy}
+
+Each game should be explainable in one sentence. No game should rely on more than one permanent meter. Portrait layout has priority. The player should always understand what a collect symbol does and why a feature is getting closer.
+
+\section{Compliance And Responsible-Gaming Notes}
+
+This is concept work only. Do not describe the series as certified, market-ready, regulator-approved, or operator-approved. The core design should not rely on feature buy. Prize language should avoid jackpot terms unless a specific jackpot system is defined and reviewed.
+
+Every title needs an underage-appeal check, especially Moon Circuit and Crown Garden. Bright visuals are allowed, but childlike mascot behavior, toy framing, nursery tone, and youth-culture references are not.
+
+\section{Open Flaws And Questions}
+
+\begin{longtable}{p{0.16\textwidth} p{0.24\textwidth} p{0.50\textwidth}}
+\toprule
+Severity & Area & Question \\
+\midrule
+P1 & Research & Is Vaultline the strongest broad-market series wrapper after fresh benchmark research? \\
+P1 & Math & Do the seed cycles and RTP weights create the intended Low to Medium feel? \\
+P1 & Compliance & Are any worlds or characters likely to create underage-appeal risk? \\
+P2 & Naming & Are the city subtitles commercial enough without sounding generic? \\
+\bottomrule
+\end{longtable}
+
+\section{Daily Change Log}
+
+\begin{longtable}{p{0.16\textwidth} p{0.18\textwidth} p{0.56\textwidth}}
+\toprule
+Date & Version & Change \\
+\midrule
+2026-06-03 & v0.1-seed & Created seed series, five game outlines, and 96.20\% RTP target tables. \\
+\bottomrule
+\end{longtable}
+
+\end{document}
