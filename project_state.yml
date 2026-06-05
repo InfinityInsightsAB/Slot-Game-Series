@@ -1,11 +1,11 @@
 consensus_reached: false
-review_status: seed_unreviewed
-current_series_version: v0.1-seed
-last_run_date: null
+review_status: round_2_cold_audit_rerun_complete
+current_series_version: v0.5-round2
+last_run_date: 2026-06-04
 consecutive_clean_runs: 0
-open_p0_flaws: null
-open_p1_flaws: null
-open_p2_notes: null
+open_p0_flaws: 0
+open_p1_flaws: 10
+open_p2_notes: 5
 latest_pdf: build/main_series.pdf
 rtp_target: "96.20%"
 math_status: DESIGN_TARGET_NOT_CERTIFIED

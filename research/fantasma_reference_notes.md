@@ -13,3 +13,24 @@ Fantasma is not the creative style target for this project. It is only a light b
 ## Working Guardrail
 
 The series may borrow the design lesson "polished, mobile-readable, not absurdly volatile," but should not borrow Fantasma's themes, art direction, names, or feature packaging.
+
+## Round 1 Guardrail Update - 2026-06-03
+
+| Claim | Source URL | Tier | Observation Status | Retrieved Date | Notes |
+|---|---|---:|---|---|---|
+| Fantasma remains only a limited benchmark for mobile readability and approachable presentation, not a style target. | https://igaming.lnw.com/studios/fantasma/ | T2 | PARTNER_PAGE_RESEARCHED | 2026-06-03 | Light & Wonder frames Fantasma as mobile-first and repeat-play oriented; use this as a UX lens only. |
+| One-handed mobile play should be treated as a concrete design proof requirement. | https://www.fantasmagames.com/wp-content/uploads/2022/04/Fantasma-Games-AB-Annual-Report-21.pdf | T1 | OFFICIAL_PDF_SHEET_RESEARCHED | 2026-06-03 | Agent 04 used this as evidence for portrait HUD and one-handed interaction tests. |
+
+## Round 1 Recheck Guardrail Update - 2026-06-04
+
+| Claim | Source URL | Tier | Observation Status | Retrieved Date | Notes |
+|---|---|---:|---|---|---|
+| Fantasma remains a limited benchmark for mobile-first repeat-play clarity only. | https://igaming.lnw.com/studios/fantasma/ | T2 | PARTNER_PAGE_RESEARCHED | 2026-06-04 | Agents rechecked the source but did not use Fantasma as a creative style target. |
+| One-handed portrait proof remains a hard UX gate. | https://www.fantasmagames.com/wp-content/uploads/2022/04/Fantasma-Games-AB-Annual-Report-21.pdf | T1 | OFFICIAL_PDF_SHEET_RESEARCHED | 2026-06-04 | Every Vaultline title still needs 360x640 and 390x844 HUD proof with one permanent meter, current state, controls, win display, and legal/session reserve. |
+
+## Round 1 Run-002 Guardrail Update - 2026-06-04
+
+| Claim | Source URL | Tier | Observation Status | Retrieved Date | Notes |
+|---|---|---:|---|---|---|
+| Fantasma remains a benchmark boundary, not a creative source to imitate. | https://igaming.lnw.com/studios/fantasma/ | T2 | PARTNER_PAGE_RESEARCHED | 2026-06-04 | Agent 02 rechecked fire/titan adjacency while keeping Ember Station away from fire-god, forge, and Fantasma-style copying. |
+| One-handed and vertical-screen proof should be paired with broader mobile evidence. | https://www.fantasmagames.com/wp-content/uploads/2022/04/Fantasma-Games-AB-Annual-Report-21.pdf; https://www.hacksawgaming.com/games/slots | T1 | OFFICIAL_PDF_SHEET_RESEARCHED / OFFICIAL_PAGE_RESEARCHED | 2026-06-04 | Run-002 reaffirmed 360x640 and 390x844 HUD proofs as mandatory before UX or art approval. |

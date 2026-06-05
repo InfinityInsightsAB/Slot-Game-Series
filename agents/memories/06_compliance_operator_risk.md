@@ -2,11 +2,13 @@
 
 ## Standing beliefs
 
-- Empty until evidence is added.
+- Public-facing gambling game names, thumbnails, logos, screenshots, descriptions, and play-for-free promotions must be age-appeal reviewed, not just the in-game art. Source: https://www.asa.org.uk/news/particularly-appealing-guidance-for-gambling-operators-not-children.html. Why it matters: Moon Circuit, Crown Garden, and any future bright or cute theme can fail before gameplay if store/operator imagery has strong under-18 appeal.
+- The default regulated-market envelope for online slots should explicitly exclude feature buy/bonus buy, autoplay, turbo/quick spin/slam stop, multi-game play, false-win celebration, chase/continue prompts, and undefined jackpot wording. Sources: https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-14-responsible-product-design, https://www.gamblingcommission.gov.uk/news/article/games-warning-for-online-operators, and https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-9-progressive-jackpot-systems. Why it matters: these are repeat consensus blockers for UK/Ontario-facing concepts.
 
 ## Research sources worth revisiting
 
-- Empty until evidence is added.
+- UK RTS 6 and MGA player protection demo guidance: https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games and https://www.mga.org.mt/licensee-hub/compliance/player-protection/. Why it matters: demo/free-play cannot be used as a boosted marketing-only experience without clear labeling and equivalence controls.
+- Social/free-play positioning reference: https://www.playngo.com/social-casino. Why it matters: future social/free-play variants must clearly separate entertainment-only play from regulated real-money deployment.
 
 ## Past decisions and why
 
@@ -15,6 +17,12 @@
 ## Dated notes
 
 - 2026-06-03: Project created. No independent agent notes yet.
+- 2026-06-03: Round 1 compliance review found no P0 issue, but blocked approval until age-appeal gates, RTP/rules auditability, regulated-market envelope, and Crown Garden scope/certification matrix are written and tested.
+- 2026-06-03: Round 2 compliance review added Ontario mobile/online review as a standing lens for Vaultline. AGCO Standard Interpretation 14-010 requires clear, non-misleading game design and says free-to-play games must not misrepresent likelihood of winning or prize distribution. Source: https://www.agco.ca/sites/default/files/14-010.pdf. Why it matters: Vaultline uses meters, movement, and demos/social variants that could mislead if rules, odds, or free-play behavior differ from real-money builds.
+- 2026-06-03: Round 2 compliance review added US/social-free-play review as a standing lens. Distinguish social casino entertainment from real-money gambling app distribution. Sources: https://support.google.com/googleplay/android-developer/answer/9877032/, https://developer.apple.com/app-store/review/guidelines/, and https://www.playngo.com/social-casino. Why it matters: future Vaultline social/free-play variants need no cash/crypto/sweep/stakes positioning, age controls, and no cross-promotion into unlicensed real-money play.
+- 2026-06-04: Treat demo/free-play/social deployment as a P1 gate whenever the series may be shown outside internal docs. UKGC RTS 6, MGA player protection, AGCO 14-010, Google Play, Apple, and Play'n GO social-casino sources all point to the same rule: no misleading prize distribution, no unlabeled boosted demo, no cash/crypto/sweepstakes/stakes framing, and no real-money availability without licensing/geo controls. Sources: https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games, https://www.mga.org.mt/licensee-hub/compliance/player-protection/, https://www.agco.ca/sites/default/files/14-010.pdf, https://support.google.com/googleplay/android-developer/answer/9877032?hl=en, https://developer.apple.com/app-store/review/guidelines/, and https://www.playngo.com/social-casino. Why it matters: Vaultline can pass concept review but still fail operator/platform review if social/free-play copy drifts into sweepstakes, real-money, or boosted-demo claims.
+- 2026-06-04 run-002: Treat ASA/CAP social-ad enforcement as a standing Agent 06 gate. The ASA/CAP enforcement notice published on 2026-06-04 says gambling ads likely to strongly appeal to under-18s should be amended or withdrawn and that active monitoring begins on 2026-06-11. Source: https://www.asa.org.uk/resource/enforcement-notice-gambling-ads-with-strong-appeal-to-under-18s.html. Why it matters: Vaultline title cards, thumbnails, screenshots, short videos, and social/free-play promos must receive adult-code signoff before any external use, not only before regulated release.
+- 2026-06-04 run-002: Treat RG/session UI reserve as a compliance artifact, not only a UX artifact. Swedish guidance covers pinned responsible-gaming links, session-time and balance display, game-name display, round duration, and no misleading near-win/choice presentation. MGA requires responsible-gaming messaging, limits, reality checks, self-exclusion, minor controls, and demo RTP parity. Sources: https://www.spelinspektionen.se/globalassets/dokument/engelska/guidelines-for-sifs-2022_3-and-for-chapters-1-and-4-of-lifs-2018_4-maj-2025.pdf and https://www.mga.org.mt/licensee-hub/compliance/player-protection/. Why it matters: future Vaultline portrait proofs must reserve visible space for responsible-gaming, session, help/rules, and jurisdiction controls before Agent 06 can approve operator readiness.
 
 ## Rule
 

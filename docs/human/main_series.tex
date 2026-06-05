@@ -9,7 +9,7 @@
 
 \title{Slot Series Lab\\Main Series Document}
 \author{Infinity Insights AB}
-\date{Seed version v0.1 -- 2026-06-03}
+\date{Round 2 cold audit v0.5 -- 2026-06-04}
 
 \newcommand{\status}{\texttt{DESIGN\_TARGET\_NOT\_CERTIFIED}}
 \newcommand{\rtptarget}{96.20\%}
@@ -53,6 +53,46 @@ The project starts from three research rules:
 
 Compliance review is concept-level only. Regulator sources such as UKGC remote technical standards, UKGC feature buy-in warnings, ASA child-appeal guidance, Swedish responsible-gambling guidance, and MGA player-protection material are included in the seed source manifest.\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/3-remote-gambling-and-software-technical-standards}}\footnote{\url{https://www.gamblingcommission.gov.uk/news/article/games-warning-for-online-operators}}\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}}\footnote{\url{https://www2.spelinspektionen.se/en/rules-and-regulation/eng-spelansvar-omsorgsplikt/}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}
 
+\subsection{Round 1 Fresh Source Register}
+
+Round 1 agents completed fresh research on 2026-06-03 and completed fresh research rechecks on 2026-06-04, including run-002. No agent claimed playable demo testing. The following source-status table records the main evidence merged into this human document.
+
+\begin{longtable}{p{0.34\textwidth} p{0.09\textwidth} p{0.22\textwidth} p{0.25\textwidth}}
+\toprule
+Source & Tier & Observation Status & Project Use \\
+\midrule
+\url{https://netent.com/games/starburst/} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Accessible low-complexity benchmark with public RTP, hit frequency, max payout, expanding wilds, and respins. \\
+\url{https://netent.com/games/starburst-galaxy} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Caution benchmark for sequel feature load, higher max payout, and multiple feature systems. \\
+\url{https://netent.com/games/wild-bazaar} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Low-complexity 5x4 benchmark with public RTP, hit frequency, and max payout. \\
+\url{https://www.pragmaticplay.com/en/games/big-bass-keeping-it-reel/?cur=USD\&gamelang=en} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Series and RTP-publication benchmark. \\
+\url{https://www.playngo.com/series/moon-princess} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Provider series page benchmark for connected title identity. \\
+\url{https://www.playngo.com/games/track-n\%27-gold} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Rail/vault overlap check for Ember Station and the Vaultline wrapper. \\
+\url{https://www.playngo.com/games/manta-mayhem} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Underwater creature, pearl, and treasure overlap check for Tide Exchange. \\
+\url{https://www.relax-gaming.com/products/casino/moneytrain4} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Rail-series feature-density and max-win positioning benchmark. \\
+\url{https://www.hacksawgaming.com/games/slots} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Mobile-first and vertical-screen slot presentation benchmark. \\
+\url{https://igaming.lnw.com/systems/} & T2 & PARTNER\_PAGE\_RESEARCHED & Distribution context for mobile framework, regulatory readiness, and launch-asset expectations. \\
+\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning} & T0 & REGULATOR\_SOURCE\_RESEARCHED & Rules clarity, RTP/likelihood disclosure, feature-state, and collection-token display lens. \\
+\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-14-responsible-product-design} & T0 & REGULATOR\_SOURCE\_RESEARCHED & Responsible product-design envelope for slot cycle speed, speed-up controls, and win presentation. \\
+\url{https://www.gamblingcommission.gov.uk/news/article/games-warning-for-online-operators} & T0 & REGULATOR\_SOURCE\_RESEARCHED & Feature buy-in transparency and safety warning. \\
+\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html} & T0 & REGULATOR\_SOURCE\_RESEARCHED & Under-18 appeal review for names, themes, characters, thumbnails, and screenshots. \\
+\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/} & T0 & REGULATOR\_SOURCE\_RESEARCHED & Player-protection and responsible-gaming lens. \\
+\url{https://www.playngo.com/games/granny\%27s-wild} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Current provider launch-page and collect-feature density benchmark. \\
+\url{https://www.playngo.com/games/lawn-n\%27-disorder} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Garden, creature, comedy, and underage-appeal overlap check for Crown Garden. \\
+\url{https://www.pragmaticplay.com/en/news/pragmatic-play-celebrates-tenth-catch-with-big-bass-hold-spinner-megaways/} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Long-running series and repeated protagonist benchmark. \\
+\url{https://www.agco.ca/sites/default/files/13-018.pdf} & T0 & OFFICIAL\_PDF\_SHEET\_RESEARCHED & Ontario help-screen, rules, odds, and returns information lens. \\
+\url{https://www.agco.ca/sites/default/files/14-010.pdf} & T0 & OFFICIAL\_PDF\_SHEET\_RESEARCHED & Ontario mobile/browser and free-play non-misrepresentation lens. \\
+\url{https://www.mga.org.mt/faqs/where-should-the-game-rules-for-online-games-be-displayed/} & T0 & REGULATOR\_SOURCE\_RESEARCHED & One-click game-rule accessibility lens. \\
+\url{https://support.google.com/googleplay/android-developer/answer/9877032?hl=en} & T2 & PARTNER\_PAGE\_RESEARCHED & Platform policy lens for gambling/social-casino listings, age controls, licensing, and targeting. \\
+\url{https://developer.apple.com/app-store/review/guidelines/} & T2 & PARTNER\_PAGE\_RESEARCHED & Platform policy lens for real-money gaming licensing and georestriction. \\
+\url{https://www.playngo.com/social-casino} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Social-casino positioning reference for no-real-money variants. \\
+\url{https://igaming.lnw.com/portfolio/} & T2 & PARTNER\_PAGE\_RESEARCHED & Operator-facing metadata lens for RTP, max exposure, volatility, channel, and game fields. \\
+\url{https://www.asa.org.uk/resource/enforcement-notice-gambling-ads-with-strong-appeal-to-under-18s.html} & T0 & REGULATOR\_SOURCE\_RESEARCHED & Social-media gambling ad enforcement lens for strong under-18 appeal. \\
+\url{https://www.spelinspektionen.se/globalassets/dokument/engelska/guidelines-for-sifs-2022_3-and-for-chapters-1-and-4-of-lifs-2018_4-maj-2025.pdf} & T0 & OFFICIAL\_PDF\_SHEET\_RESEARCHED & Responsible-gaming UI, session time, game-name display, round duration, and misleading near-win/player-choice lens. \\
+\url{https://agco.ca/en/lottery-and-gaming/guidance-igaming-operators-identifying-and-supporting-players-risk-harm} & T0 & REGULATOR\_SOURCE\_RESEARCHED & Operator player-risk monitoring and support lens. \\
+\url{https://www.mga.org.mt/faqs/where-should-the-game-rules-for-online-games-be-displayed/} & T0 & REGULATOR\_SOURCE\_RESEARCHED & One-click online-game rules accessibility lens. \\
+\bottomrule
+\end{longtable}
+
 \section{Series Pillars}
 
 \begin{description}
@@ -62,6 +102,75 @@ Compliance review is concept-level only. Regulator sources such as UKGC remote t
   \item[Adult-coded worlds:] cinematic city fantasy, nightlife, architecture, transit, markets, circuits, and gardens instead of toy-like or child-directed framing.
   \item[Approachable volatility:] base games should have meaningful texture; the series should not rely on rare dead-spins-to-huge-bonus pacing.
 \end{description}
+
+\section{Round 1 Research Revision Gates}
+
+Round 1 did not find a clearly better full-series direction. The required improvement is to make the current direction more testable and less lore-dependent before any Round 2 audit.
+
+\subsection{Series Identity Gate}
+
+The shared Signal Key must be visible as play grammar, not only as backstory. Each title now uses the same repeatable pattern:
+
+\begin{center}
+\textbf{Signal Key lands or collects} $\rightarrow$ \textbf{city stamp pulses} $\rightarrow$ \textbf{one city-specific meter or feature state advances}
+\end{center}
+
+The local city verb remains different in every game. The shared identity is the key pulse, stamp frame, and one visible state change. This is a concept rule, not a certified game rule.
+
+\begin{longtable}{p{0.20\textwidth} p{0.16\textwidth} p{0.24\textwidth} p{0.30\textwidth}}
+\toprule
+Game & City Verb & Shared Signal Key Moment & Unique Execution \\
+\midrule
+Neon Harbor & Light & Key pulse lights the Harbor Beacon. & Five-step Beacon meter and Harbor Hold Respins. \\
+Ember Station & Charge & Key pulse routes heat through the station stamp. & Spark Tickets and charged rails. \\
+Moon Circuit & Move & Key pulse marks the next circuit lane. & Drift Wild movement and lap progress. \\
+Tide Exchange & Open & Key pulse rings the exchange bell and unlocks a chamber. & Pearl-index keys and chamber doors. \\
+Crown Garden & Bloom & Key pulse selects one city stamp. & One active City Stamp modifier at a time. \\
+\bottomrule
+\end{longtable}
+
+\subsection{Mobile And Lobby Gate}
+
+Before consensus, every game needs a portrait HUD proof at 360x640 and 390x844. The proof must show reel frame, one permanent meter, collect symbol, feature-state text, rules/help entry, spin and bet controls, win display, and legal/session UI reserve. Title cards must be tested at mobile lobby size with the city title, feature object, and Vaultline mark readable in one glance.
+
+\subsection{Math Proof Gate}
+
+The RTP tables below still total \rtptarget{} and remain \status{}. Round 1 requires additional concept fields before approval: max-win band, overall hit-frequency target, base hit-frequency target, feature-entry band, meter threshold, carry-over/reset behavior, and interaction reserves where feature value cannot be cleanly separated from line or ways wins. These fields are design targets, not certified math.
+
+The 2026-06-04 math recheck added a required \textbf{identity math card} for every game. Each card must show overall hit frequency, base hit frequency, meaningful-hit target, progress events per 50 spins, feature-entry band, expected meter-completion cycle, dry-spell target, 95th and 99th percentile feature outcomes, max-win cap, max exposure, and interaction-reserve dependency map. This requirement is based on the agents' official-source comparison that public game pages often publish RTP together with hit frequency, max payout, and feature load.\footnote{\url{https://netent.com/games/starburst/}}\footnote{\url{https://netent.com/games/wild-bazaar}}\footnote{\url{https://netent.com/games/starburst-galaxy}}\footnote{\url{https://netent.com/games/drive}}
+
+\subsection{Adult-Code And Product-Safety Gate}
+
+The default regulated-market concept envelope is:
+
+\begin{itemize}
+  \item no Feature Buy, Bonus Buy, Win Exchange, ante-buy shortcut, or paid feature shortcut unless a later market-specific compliance review approves it;
+  \item no autoplay, turbo, quick spin, slam stop, or multi-game play in UK-style regulated builds;
+  \item no celebratory audiovisual treatment for returns at or below stake in UK-style regulated builds;
+  \item no jackpot, progressive, guaranteed, must-win, ready, due, hot streak, profit, yield, portfolio, or income-style language unless a reviewed rules model supports it;
+  \item no cartoon mascots, toy vehicles, fairy-tale nursery framing, cute sea-creature cast, adolescent racing cues, or child-directed names, thumbnails, screenshots, or descriptions.
+\end{itemize}
+
+\subsection{Round 1 Recheck Proof Package}
+
+The 2026-06-04 Round 1 research/revision pass returned six \texttt{NEEDS\_REVISION} verdicts, no P0 flaws, and no evidence-backed better full-series direction. Consensus remains false because proof artifacts are still missing.
+
+Before any later audit can approve the series, the proof package must include:
+
+\begin{itemize}
+  \item five mobile lobby cards in series-dominant, city-dominant, and feature-object variants;
+  \item one Signal Key identity sheet showing \texttt{Signal Key lands/collects -> city stamp pulse -> one state advances} for all five games;
+  \item 360x640 and 390x844 portrait HUD proofs for all five games;
+  \item one state-machine diagram per game showing trigger, state change, visible feedback, carry-over/reset, and EV bucket;
+  \item one pacing matrix per game with progress events per 50 spins, meaningful hits, teaser frequency, dry-spell target, animation budget, and not-a-win treatment;
+  \item one responsible-gaming, session, and legal UI reserve proof per portrait HUD showing game name, help/rules, responsible-gaming link or message, session or reality-check entry, balance/currency field where required, limits, self-exclusion access, and jurisdiction toggles;
+  \item adult-code signoff for every title card, logo, thumbnail, screenshot, description, free-play promotion, and app/store listing concept;
+  \item Tide Exchange title/HUD/symbol sheet centered on exchange bell, pressure doors, glass-dome market hall, vault ledger, pearl-index key, and ticker rail;
+  \item Crown Garden five-row cameo matrix with one stamp icon, one timing point, one value source, one animation class, one fail-safe, and one help-screen sentence per city;
+  \item deployment matrix separating regulated real-money, demo/free-play, social casino, video promo, and app-store listing uses.
+\end{itemize}
+
+The deployment matrix must keep demo/free-play and social-casino positioning separate from regulated real-money deployment. Social/free-play materials must not imply cash prizes, crypto, sweepstakes, stakes, deposits, wagering, redemptions, or real-money calls to action, and edited or boosted demonstration footage must be labeled.\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}\footnote{\url{https://www.agco.ca/sites/default/files/14-010.pdf}}\footnote{\url{https://support.google.com/googleplay/android-developer/answer/9877032?hl=en}}\footnote{\url{https://developer.apple.com/app-store/review/guidelines/}}\footnote{\url{https://www.playngo.com/social-casino}}
 
 \section{Shared Story And Title System}
 
@@ -91,7 +200,7 @@ Each table must total \rtptarget{}. The RTP column is contribution to total RTP.
 \mathrm{Average\ Value} = \mathrm{RTP\ Contribution\ As\ Decimal} \times \mathrm{Cycle}
 \]
 
-For example, 12.00\% RTP at a 1 in 200 cycle implies an average value of 24.0x. Feature RTP should exclude normal line or ways wins unless interaction cannot be separated. If interactions cannot be separated, the table must include an interaction reserve row.
+For example, 12.00\% RTP at a 1 in 200 cycle implies an average value of 24.0x. Feature RTP should exclude normal line or ways wins unless interaction cannot be separated. If interactions cannot be separated, the table must include an interaction reserve row. An interaction reserve is not a standalone event, so its cycle and value may be marked not applicable until simulation separates the dependent value.
 
 \section{Game 1: Vaultline: Neon Harbor}
 
@@ -124,10 +233,11 @@ RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Low-Medium.
 \toprule
 Type & RTP & Cycle & Value & Note \\
 \midrule
-Line/Ways Wins & 70.50\% & Every spin & Base texture & Frequent small and medium wins. \\
-Signal Buoy Collects & 6.20\% & 1 in 80 & 4.96x & Meter value excluding base wins. \\
-Harbor Hold Respins & 8.50\% & 1 in 145 & 12.33x & Locked buoy prize event. \\
+Line/Ways Wins & 69.30\% & Every spin & Base texture & Frequent small and medium wins. \\
+Signal Buoy Collects & 5.70\% & 1 in 80 & 4.56x & Meter value excluding base wins. \\
+Harbor Hold Respins & 8.20\% & 1 in 145 & 11.89x & Locked buoy prize event. \\
 Free Spins & 11.00\% & 1 in 220 & 24.20x & Beacon Multiplier climax. \\
+Interaction Reserve & 2.00\% & N/A & N/A & Beacon multiplier, meter-completion, and respin dependencies pending simulation. \\
 \midrule
 Total & 96.20\% & -- & -- & Concept target only. \\
 \bottomrule
@@ -136,6 +246,12 @@ Total & 96.20\% & -- & -- & Concept target only. \\
 \subsection{UX Targets}
 
 One visible beacon meter, high symbol contrast, and no more than five meter steps. The opener must teach the series language quickly.
+
+\subsection{Round 1 Proof Targets}
+
+Concept max-win band: 800x to 1,500x. Overall hit-frequency target: accessible, broadly comparable to low-complexity official benchmarks that publish hit frequency and max payout together.\footnote{\url{https://netent.com/games/starburst/}}\footnote{\url{https://netent.com/games/wild-bazaar}} The Beacon meter must state symbol hit rate, steps required, average progress per trigger, carry-over/reset behavior, and expected completed-meter cycle before Round 2.
+
+The 2026-06-04 math recheck specifically flags a cycle ambiguity: if five one-step Signal Buoys each appear at 1 in 80, a simple expected completion cycle is about 1 in 400, not the listed 1 in 145 Harbor Hold Respins. The design must define whether Signal Buoys are paid micro-events, meter steps, multi-step progress symbols, random direct respin triggers, or a separate trigger path. A low-value Beacon Flash or prism-buoy pulse may be tested as first-memory visual texture, but it must not add a second meter or new RTP bucket.\footnote{\url{https://netent.com/games/starburst/}}
 
 \subsection{Risks}
 
@@ -172,10 +288,11 @@ RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Medium.
 \toprule
 Type & RTP & Cycle & Value & Note \\
 \midrule
-Line/Ways Wins & 66.00\% & Every spin & Base texture & Medium base contribution. \\
-Spark Ticket Charges & 7.00\% & 1 in 70 & 4.90x & One-spin charged rail value. \\
-Charged Rail Respins & 10.20\% & 1 in 155 & 15.81x & Main respin feature. \\
-Free Spins & 13.00\% & 1 in 240 & 31.20x & Route Heat ladder value. \\
+Line/Ways Wins & 64.00\% & Every spin & Base texture & Medium base contribution. \\
+Spark Ticket Charges & 6.50\% & 1 in 70 & 4.55x & One-spin charged rail value. \\
+Charged Rail Respins & 9.80\% & 1 in 155 & 15.19x & Main respin feature. \\
+Free Spins & 12.40\% & 1 in 240 & 29.76x & Route Heat ladder value. \\
+Interaction Reserve & 3.50\% & N/A & N/A & Wild rail, Route Heat, and line-win uplift dependencies pending simulation. \\
 \midrule
 Total & 96.20\% & -- & -- & Concept target only. \\
 \bottomrule
@@ -184,6 +301,12 @@ Total & 96.20\% & -- & -- & Concept target only. \\
 \subsection{UX Targets}
 
 The signal reel must be readable at mobile size. The player should understand: collect tickets, charge rails, unlock route heat.
+
+\subsection{Round 1 Proof Targets}
+
+Concept max-win band: 1,500x to 2,500x unless later simulation proves Medium feel at a higher cap. The slim signal reel must be treated as a feature input, not a second permanent meter. The art bible must keep Ember Station as geothermal signal infrastructure and explicitly exclude gods, forge hammers, anvils, western rail, gold-train, conductor, and jackpot-wheel language.\footnote{\url{https://www.playngo.com/games/track-n\%27-gold}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}}
+
+The 2026-06-04 recheck keeps Ember as viable but requires a stronger overlap bible because current official pages already use rail, signal, train, vault, gold, Hold'n Win, and dense rail-feature language.\footnote{\url{https://www.playngo.com/games/track-n\%27-gold}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}} Ember's proof artifact must show the slim signal reel as a narrow feature input overlay tied to the Station Gauge, not as a second permanent meter.
 
 \subsection{Risks}
 
@@ -220,10 +343,11 @@ RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Low-Medium.
 \toprule
 Type & RTP & Cycle & Value & Note \\
 \midrule
-Line/Ways Wins & 73.40\% & Every spin & Base texture & Highest base texture in seed set. \\
-Drift Wild Movement & 5.00\% & 1 in 60 & 3.00x & Frequent movement value. \\
-Lap Multiplier Events & 6.80\% & 1 in 130 & 8.84x & Visible lap progression. \\
-Free Spins & 11.00\% & 1 in 260 & 28.60x & Lower frequency, controlled value. \\
+Line/Ways Wins & 71.40\% & Every spin & Base texture & Highest base texture in revised set. \\
+Drift Wild Movement & 4.70\% & 1 in 60 & 2.82x & Frequent movement value. \\
+Lap Multiplier Events & 6.50\% & 1 in 130 & 8.45x & Visible lap progression. \\
+Free Spins & 10.80\% & 1 in 260 & 28.08x & Lower frequency, controlled value. \\
+Interaction Reserve & 2.80\% & N/A & N/A & Moving wild, lap multiplier, and free-spin uplift dependencies pending simulation. \\
 \midrule
 Total & 96.20\% & -- & -- & Concept target only. \\
 \bottomrule
@@ -232,6 +356,12 @@ Total & 96.20\% & -- & -- & Concept target only. \\
 \subsection{UX Targets}
 
 Movement must be obvious without slowing every spin. Lap progress should fit in one small track UI.
+
+\subsection{Round 1 Proof Targets}
+
+Concept max-win band: 800x to 1,500x. The lap meter must be a compact progress rail, not a dashboard. The adult-code art gate bans toy-car proportions, mascot drivers, school/team motifs, adolescent street-racing tone, youth slang, and arcade-kart language. Adult silhouettes, rooftop night architecture, timing pylons, premium motorsport lighting, and route-control UI are allowed.\footnote{\url{https://netent.com/games/drive}}\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}}
+
+The 2026-06-04 recheck adds that Moon Circuit public copy should avoid childlike racing prompts and pressure copy. Title cards and screenshots must prove adult rooftop time-trial tone rather than toy, kart, mascot, school/team, or youth-franchise cues.\footnote{\url{https://www.playngo.com/games/hugo-carts}}\footnote{\url{https://www.asa.org.uk/type/non_broadcast/code_section/16.html}}
 
 \subsection{Risks}
 
@@ -249,13 +379,13 @@ Glass-domed ocean exchange, pearl tickers, deep-sea elevators, and premium vault
 
 \subsection{Detailed Game Description}
 
-Pearl Keys collect in the base game and open chamber locks. Chamber Respins reveal prize panels. Free Spins start with a chamber map where locked pearls can open extra multipliers or wild positions.
+Pearl-index keys collect in the base game and open pressure-vault chamber locks. Chamber Respins reveal settlement panels. Free Spins start with a chamber map where locked pearl-index markers can open extra multipliers or wild positions.
 
 \subsection{Core Mechanics}
 
 \begin{itemize}
   \item 6x4 ways layout.
-  \item Pearl Key collection.
+  \item Pearl-index key collection.
   \item Chamber Respins.
   \item Free Spins with chamber map modifiers.
 \end{itemize}
@@ -268,10 +398,11 @@ RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Medium.
 \toprule
 Type & RTP & Cycle & Value & Note \\
 \midrule
-Line/Ways Wins & 67.50\% & Every spin & Base texture & Balanced base game. \\
-Pearl Key Collects & 7.70\% & 1 in 75 & 5.78x & Key progress and small reveals. \\
-Chamber Respins & 9.50\% & 1 in 170 & 16.15x & Main chamber event. \\
-Free Spins & 11.50\% & 1 in 245 & 28.18x & Chamber map value. \\
+Line/Ways Wins & 65.50\% & Every spin & Base texture & Balanced base game. \\
+Pearl-Index Key Collects & 7.10\% & 1 in 75 & 5.33x & Key progress and small reveals. \\
+Chamber Respins & 9.10\% & 1 in 170 & 15.47x & Main chamber event. \\
+Free Spins & 11.00\% & 1 in 245 & 26.95x & Chamber map value. \\
+Interaction Reserve & 3.50\% & N/A & N/A & Key threshold, chamber map, and wild/multiplier dependencies pending simulation. \\
 \midrule
 Total & 96.20\% & -- & -- & Concept target only. \\
 \bottomrule
@@ -280,6 +411,12 @@ Total & 96.20\% & -- & -- & Concept target only. \\
 \subsection{UX Targets}
 
 Pearl keys must have a direct visual promise: collect keys, open chambers. No hidden economy system.
+
+\subsection{Round 1 Proof Targets}
+
+Concept max-win band: 1,500x to 2,500x. Tide Exchange must read first as an underwater market hall and pressure-vault system, not a treasure-cove game. Allowed symbols include exchange bell, pressure doors, glass-dome floor, vault ledger, luminous ticker rail, and pearl-index key. Banned primary cues include mermaids, cute sea creatures, clams, pirate treasure, treasure chests, reef comedy, profit, yield, portfolio, and income-style copy.\footnote{\url{https://www.playngo.com/games/manta-mayhem}}\footnote{\url{https://www.pragmaticplay.com/en/games/fishin-reels/}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}
+
+The 2026-06-04 recheck keeps Tide Exchange as the highest originality and copy-risk title. The banned copy list now also includes returns, trade signal, market-beating, cashout, sure, due, and guaranteed unless specifically reviewed in context. The Tide proof artifact must include a title card, portrait HUD, and symbol sheet centered on exchange/vault infrastructure.\footnote{\url{https://www.relax-gaming.com/products/casino/sailsoffortune}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}
 
 \subsection{Risks}
 
@@ -297,7 +434,7 @@ Adult-coded rooftop garden, crown glasshouse, night skyline, gem flowers, archit
 
 \subsection{Detailed Game Description}
 
-City Stamps from the prior worlds appear as simple cameo modifiers. Only one cameo modifier can be active at a time. The main Garden Bloom meter unlocks Signal Respins. Free Spins activate the Five Key Bloom, where one city modifier is chosen per spin.
+City Stamps from the prior worlds appear as simple cameo modifiers. Only one cameo modifier can be active at a time, and it must use one shared UI slot with one-line rules text. The main Garden Bloom meter unlocks Signal Respins. Free Spins activate the Five Key Bloom, where one city modifier is chosen per spin.
 
 \subsection{Core Mechanics}
 
@@ -316,10 +453,11 @@ RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Medium.
 \toprule
 Type & RTP & Cycle & Value & Note \\
 \midrule
-Line/Ways Wins & 64.80\% & Every spin & Base texture & Lower base RTP, still not dead. \\
-City Cameo Modifiers & 8.40\% & 1 in 90 & 7.56x & One simple modifier at a time. \\
-Signal Respins & 9.80\% & 1 in 170 & 16.66x & Main bloom respin event. \\
-Free Spins & 13.20\% & 1 in 260 & 34.32x & Five Key Bloom climax. \\
+Line/Ways Wins & 62.50\% & Every spin & Base texture & Lower base RTP, still not dead. \\
+City Cameo Modifiers & 7.80\% & 1 in 90 & 7.02x & One simple modifier at a time. \\
+Signal Respins & 9.20\% & 1 in 170 & 15.64x & Main bloom respin event. \\
+Free Spins & 12.70\% & 1 in 260 & 33.02x & Five Key Bloom climax. \\
+Interaction Reserve & 4.00\% & N/A & N/A & Cameo, respin, and Five Key Bloom dependencies pending simulation. \\
 \midrule
 Total & 96.20\% & -- & -- & Concept target only. \\
 \bottomrule
@@ -328,6 +466,12 @@ Total & 96.20\% & -- & -- & Concept target only. \\
 \subsection{UX Targets}
 
 The finale must work for a new player. Prior-game references are visual rewards, not required knowledge.
+
+\subsection{Round 1 Proof Targets}
+
+Concept max-win band: 2,000x to 3,000x unless all agents later approve a different Medium-volatility cap with evidence. The cameo matrix is frozen to five rows: one stamp icon, one timing point, one value source, one animation class, and one fail-safe per city. If any modifier needs more than one help-screen sentence or creates overlapping RTP outside the interaction reserve, reduce the finale to two shared modifier families plus cosmetic city stamps. The adult-code art gate bans fairy-tale castle framing, cute flower mascots, nursery palette, princess-coded copy, and mascot reactions; it allows rooftop gala, crown glasshouse, architectural vines, skyline, and formal lighting.\footnote{\url{https://netent.com/games/starburst-galaxy}}\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}}
+
+The 2026-06-04 recheck makes Crown Garden the highest tail and production-scope risk in the current set because it has the lowest base RTP, largest feature-plus-reserve share, largest interaction reserve, and five potential modifier callbacks. Medium volatility cannot be approved until the cameo matrix includes 95th and 99th percentile feature outcomes, max exposure, fail-safe behavior, and a 10-second new-player comprehension test. Feature-stack caution sources remain Starburst Galaxy and Money Train 4.\footnote{\url{https://netent.com/games/starburst-galaxy}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}}
 
 \subsection{Risks}
 
@@ -366,16 +510,31 @@ This is concept work only. Do not describe the series as certified, market-ready
 
 Every title needs an underage-appeal check, especially Moon Circuit and Crown Garden. Bright visuals are allowed, but childlike mascot behavior, toy framing, nursery tone, and youth-culture references are not.
 
+Round 1 adds a stricter public-facing review requirement: names, logos, thumbnails, screenshots, descriptions, and any play-for-free promotion must be checked for under-18 appeal before external use.\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}} Demo or free-play builds must accurately represent the corresponding rules and prize distribution unless clearly labeled as non-gameplay demonstration footage.\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games}} No source in Round 1 was recorded as \texttt{DEMO\_TESTED}.
+
+Run-002 adds that social posts, short videos, and app-store metadata must be included in the adult-code review, and that portrait HUD proofs need a responsible-gaming/session/legal reserve before operator-readiness can be claimed.\footnote{\url{https://www.asa.org.uk/resource/enforcement-notice-gambling-ads-with-strong-appeal-to-under-18s.html}}\footnote{\url{https://www.spelinspektionen.se/globalassets/dokument/engelska/guidelines-for-sifs-2022_3-and-for-chapters-1-and-4-of-lifs-2018_4-maj-2025.pdf}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}
+
 \section{Open Flaws And Questions}
 
 \begin{longtable}{p{0.16\textwidth} p{0.24\textwidth} p{0.50\textwidth}}
 \toprule
 Severity & Area & Question \\
 \midrule
-P1 & Research & Is Vaultline the strongest broad-market series wrapper after fresh benchmark research? \\
-P1 & Math & Do the seed cycles and RTP weights create the intended Low to Medium feel? \\
-P1 & Compliance & Are any worlds or characters likely to create underage-appeal risk? \\
-P2 & Naming & Are the city subtitles commercial enough without sounding generic? \\
+P1 & Title and lobby proof & Mobile lobby title-card tests are still needed for the Vaultline mark, city names, feature objects, and repeated Signal Key moment. \\
+P1 & Series identity and Signal Key proof & The repeated Signal Key and city-stamp play grammar still needs an identity sheet and in-reel wireframes. \\
+P1 & Math proof package & Hit-frequency targets, max-win caps, feature outcome bands, meter thresholds, max exposure, and simulation proof are still missing. \\
+P1 & Meter cycles and dependency math & Collect thresholds, progress rates, reset/carry-over behavior, completion cycles, and interaction-reserve dependency maps remain under-specified. \\
+P1 & Portrait mobile UX and pacing & Portrait HUD proofs at 360x640 and 390x844 plus pacing matrices are still missing for all five games. \\
+P1 & Public adult-code asset review & Public-facing art, copy, thumbnails, screenshots, descriptions, social posts, video clips, and app-store metadata still need formal adult-code review, especially Moon Circuit, Tide Exchange, and Crown Garden. \\
+P1 & Tide Exchange & Exchange/vault differentiation must be proven in title card, HUD, copy, and symbol sheet before approval. \\
+P1 & Crown Garden & Five cameo modifiers need a bounded matrix, tail proof, and new-player comprehension test before approval. \\
+P1 & Demo/social/free-play deployment & Deployment matrix and labeling rules are missing for demo/free-play, social-casino, video promo, app-store listing, and regulated real-money variants. \\
+P1 & Production compliance acceptance & Per-game release gates are missing for feature-buy exclusion, jackpot wording, speed-up controls, false-win treatment, current-state rules, and certification claims. \\
+P2 & Neon Harbor signature & Needs one proprietary base-game visual texture without adding a second meter. \\
+P2 & Ember Station density and art bible & Needs a portrait prototype proving the slim signal reel is not a second permanent meter. \\
+P2 & Moon Circuit tone & Needs asset/copy proof that racing cues remain adult-coded. \\
+P2 & Tide Exchange copy hygiene & Needs banned-word lint across public copy, help screens, promos, and feature names. \\
+P2 & Operator package realism & Needs a compact production checklist for localization, screenshots, rules pages, RTP labels, RG/session UI reserve, asset metadata, and jurisdiction toggles. \\
 \bottomrule
 \end{longtable}
 
@@ -386,6 +545,10 @@ P2 & Naming & Are the city subtitles commercial enough without sounding generic?
 Date & Version & Change \\
 \midrule
 2026-06-03 & v0.1-seed & Created seed series, five game outlines, and 96.20\% RTP target tables. \\
+2026-06-03 & v0.2-round1 & Merged Round 1 research gates, source-status table, interaction reserves, proof targets, adult-code guardrails, and unresolved blocker list. \\
+2026-06-04 & v0.4-round1 & Merged fresh six-agent Round 1 recheck: identity math cards, state-machine gates, deployment matrix, production compliance acceptance, updated source register, and tightened Ember/Tide/Crown proof requirements. \\
+2026-06-04 & v0.5-round1 & Merged run-002 six-agent Round 1 recheck: responsible-gaming/session UI reserve, social-ad enforcement source, L\&W portfolio math fields, Swedish UI/session guidance, AGCO player-risk lens, and operator-facing brand-kit note. \\
+2026-06-04 & v0.5-round2 & Completed run-002 cold audit on disk: all six Round 2 verdicts remained \texttt{NEEDS\_REVISION}, no P0 flaw or better full-series direction was found, and consolidated blockers remain 0 P0, 10 P1, and 5 P2. \\
 \bottomrule
 \end{longtable}
 
