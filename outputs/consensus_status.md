@@ -2,32 +2,36 @@
 
 Consensus reached: false
 
-Reason: the latest run, `outputs/daily_runs/2026-06-04/run-002`, includes Round 1 research/revision reports and rerun Round 2 cold-audit reports from all six agents. All Round 1 verdicts are `NEEDS_REVISION`, all rerun Round 2 verdicts are `NEEDS_REVISION`, and unresolved P1 flaws remain.
+Reason: the 2026-06-05 proof-fixer phase produced concrete artifacts in `outputs/proof_artifacts/2026-06-05/run-001` and `outputs/proof_artifacts/latest`, but the later cold audit has not reviewed or approved them. The latest completed Round 2 reports still have six `NEEDS_REVISION` verdicts, and `outputs/unresolved_flaws.md` still contains open P1 rows marked `artifact produced, pending cold audit`.
 
 Required before approval:
 
 - Round 1 reports from all six agents.
 - Round 2 reports from all six agents.
 - Fresh research logged by every agent.
+- Proof artifacts accepted by cold audit.
 - No unresolved P0/P1 flaws.
 - Round 2 verdicts approve or approve with minor notes.
-- No evidence-backed better direction.
+- No evidence-backed better direction found.
 
 Current run status:
 
-- Round 1 reports from all six agents: complete.
+- Round 1 reports from all six agents: complete for `outputs/daily_runs/2026-06-05/run-001`.
 - Round 1 fresh research: complete.
 - Round 1 verdicts: six `NEEDS_REVISION`.
-- Round 2 reports from all six agents: complete, refreshed by cold-audit rerun.
+- Round 2 reports from all six agents: complete for `outputs/daily_runs/2026-06-05/run-001`.
 - Round 2 fresh research: complete.
 - Round 2 verdicts: six `NEEDS_REVISION`.
+- Proof-fixer artifacts from exactly six role agents: complete in `outputs/proof_artifacts/latest`.
 - Better full-series direction found: none.
+- Candidate register: Vaultline remains `WORKING_TRACK`; PrizeMarks remains `PROPOSED`; no new challenger advanced.
 - Unresolved P0 flaws: 0.
-- Unresolved P1 flaws: present, 10 consolidated blockers.
-- Unresolved P2 notes: present, 5 consolidated notes.
+- Unresolved P1 flaws: present, 10 consolidated blockers, each with artifact produced pending cold audit.
+- Unresolved P2 notes: present, 5 notes.
 
 Latest check command:
 
-- `python scripts/check_consensus.py` returned `CONSENSUS: false` on 2026-06-04 because Round 1 and rerun Round 2 reports contain P1 findings, not all Round 2 verdicts approve, and unresolved P1 rows remain.
+- `python scripts/check_consensus.py` returned `CONSENSUS: false`.
+- Reported reasons: P0/P1 findings remain in all latest Round 1 and Round 2 agent reports; not all Round 2 verdicts approve; unresolved P0/P1 flaws remain.
 
-Consensus must not be marked until every P1 in `outputs/unresolved_flaws.md` is resolved and all six final Round 2 verdicts are `APPROVE` or `APPROVE_WITH_MINOR_NOTES`.
+Consensus must not be marked from this proof-fixer phase alone.

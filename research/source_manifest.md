@@ -171,6 +171,24 @@ Retrieved date: 2026-06-04. No source below was recorded as `DEMO_TESTED`. Full 
 | https://agco.ca/en/lottery-and-gaming/guidance-igaming-operators-identifying-and-supporting-players-risk-harm | T0 | REGULATOR_SOURCE_RESEARCHED | Ontario player-risk monitoring and support lens under AGCO Internet Gaming Standards. |
 | https://www.mga.org.mt/faqs/where-should-the-game-rules-for-online-games-be-displayed/ | T0 | REGULATOR_SOURCE_RESEARCHED | One-click online-game rule accessibility lens. |
 
+## Round 1 Run-001 Fresh Sources
+
+Retrieved date: 2026-06-05. No source below was recorded as `DEMO_TESTED`. Full source logs are in `outputs/daily_runs/2026-06-05/run-001/round_1/agent_01.md` through `agent_06.md`.
+
+| Source URL | Tier | Observation Status | Use |
+|---|---:|---|---|
+| https://www.playngo.com/games/primal-rampage | T1 | OFFICIAL_PAGE_RESEARCHED | Current launch-page packaging check for title, release context, screenshots, symbols, feature promise, and free-play presentation expectations. |
+| https://www.playngo.com/games/track-n%27-gold | T1 | OFFICIAL_PAGE_RESEARCHED | Current rail/signal/train/vault/gold overlap stress test for Ember Station and mobile launch-page proof expectations. |
+| https://www.playngo.com/games/manta-mayhem | T1 | OFFICIAL_PAGE_RESEARCHED | Current underwater treasure, pearl, clam, creature, and free-play/page-asset overlap stress test for Tide Exchange. |
+| https://www.playngo.com/games/hugo-carts | T1 | OFFICIAL_PAGE_RESEARCHED | Racing/IP/cart/character tone stress test for Moon Circuit adult-code proof. |
+| https://www.playngo.com/games/lawn-n%27-disorder | T1 | OFFICIAL_PAGE_RESEARCHED | Garden/comedy/public-asset overlap stress test for Crown Garden. |
+| https://www.relax-gaming.com/products/casino/clustertumble | T1 | OFFICIAL_PAGE_RESEARCHED | Series-continuation and high-tail feature-scope caution for Crown Garden. |
+| https://www.gamblingcommission.gov.uk/news/article/ai-powered-content-marketing-sweep-to-protect-children | T0 | REGULATOR_SOURCE_RESEARCHED | 2026-06-04 UKGC/CAP content-marketing sweep source for social, short-video, thumbnail, and app-store metadata adult-code gates. |
+| https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html | T0 | REGULATOR_SOURCE_RESEARCHED | 2026-05-27 ASA/CAP appeal-to-children guidance for names, characters, youth culture, cartoon/fairy-tale cues, colorful exaggerated graphics, thumbnails, and screenshots. |
+| https://www.playngo.com/social-casino | T1 | OFFICIAL_PAGE_RESEARCHED | Entertainment-only social-casino positioning reference for no cash prize, no crypto, no sweepstakes, no stakes, and no real-money CTA lint. |
+| https://support.google.com/googleplay/android-developer/answer/9877032?hl=en | T2 | PARTNER_PAGE_RESEARCHED | Platform policy lens for gambling/social-casino listing, licensing, georestriction, age controls, responsible-gambling display, and no real-money CTA drift. |
+| https://developer.apple.com/app-store/review/guidelines/ | T2 | PARTNER_PAGE_RESEARCHED | App-store metadata, preview, licensing, georestriction, and gambling-app review lens. |
+
 ## Research Rules
 
 - Use T0/T1 sources for hard claims whenever possible.

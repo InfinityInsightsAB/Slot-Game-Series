@@ -7,7 +7,7 @@
 
 \title{Slot Series Lab\\Consensus Report}
 \author{Infinity Insights AB}
-\date{Round 2 cold audit rerun v0.5 -- 2026-06-04}
+\date{Proof fixer v0.7 -- 2026-06-05}
 
 \begin{document}
 \maketitle
@@ -18,9 +18,11 @@ Consensus has not been reached.
 
 \section{Reason}
 
-The latest run, run-002 on 2026-06-04, now includes Round 1 reports and refreshed Round 2 reports from all six project agents. The Round 2 cold-audit rerun spawned exactly six role agents in parallel. Each completed fresh research or explicit fresh source verification before analysis, reviewed the whole five-game series and all 96.20\% RTP tables, made no \texttt{DEMO\_TESTED} claim, and found no evidence-backed better full-series direction than \textbf{Vaultline: The Five Signal Cities}.
+The latest completed daily run is \texttt{outputs/daily\_runs/2026-06-05/run-001}. It contains fresh Round 1 research/revision reports and fresh Round 2 cold-audit reports from all six project agents. This is a complete two-round daily cycle, but it is not an approval cycle because all six final Round 2 verdicts are \texttt{NEEDS\_REVISION}.
 
-Consensus cannot be marked because all six final rerun Round 2 verdicts are \texttt{NEEDS\_REVISION}, Round 1 and Round 2 reports contain P1 findings, and consolidated unresolved P1 blockers remain.
+After that audit, the 2026-06-05 proof-fixer phase produced concrete artifacts in \texttt{outputs/proof\_artifacts/2026-06-05/run-001} and \texttt{outputs/proof\_artifacts/latest}. Those artifacts are not consensus approval. Consolidated P1 blockers remain open until a later cold audit accepts the artifacts.
+
+All six Round 2 agents completed allowed-source verification or research, reviewed the whole five-game series and all 96.20\% RTP tables, made no \texttt{DEMO\_TESTED} claim, found no P0 flaw, and found no evidence-backed better full-series direction than \textbf{Vaultline: The Five Signal Cities}. The proof-fixer kept Vaultline as \texttt{WORKING\_TRACK}, kept \textbf{PrizeMarks} as \texttt{PROPOSED}, and advanced no challenger.
 
 \section{Approval Criteria}
 
@@ -28,27 +30,34 @@ Consensus cannot be marked because all six final rerun Round 2 verdicts are \tex
 \toprule
 Criterion & Status \\
 \midrule
-Round 1 reports from all six agents & Complete for 2026-06-04 run-002 \\
-Round 2 reports from all six agents & Complete and refreshed for 2026-06-04 run-002 \\
-Fresh research logged by every agent & Complete for Round 1 and Round 2 \\
+Round 1 reports from all six agents & Complete \\
+Round 2 reports from all six agents & Complete \\
+Fresh research logged by every agent & Complete \\
 No unresolved P0/P1 flaws & Not satisfied \\
 All final Round 2 verdicts approve or approve with minor notes & Not satisfied \\
 No evidence-backed better direction found & Satisfied \\
+Proof-fixer artifacts accepted by cold audit & Not satisfied \\
 \bottomrule
 \end{longtable}
 
+\section{Proof Fixer Status}
+
+The proof-fixer pack contains a run index, source note, candidate decision ledger, lobby/title-card proof, identity proof, math cards, meter dependency maps, portrait HUD wireframes, pacing matrices, art/story bible, adult-code signoff, deployment matrix, release checklist, rules clarity checklist, and naming safety gate.
+
+The incumbent math packet is marked \texttt{INTERNALLY\_RECONCILED; NOT AUDIT\_PASSED}. Simulation has not run. Every game remains RTP target 96.20\% and \texttt{DESIGN\_TARGET\_NOT\_CERTIFIED}. No playable demo was tested.
+
 \section{Latest Round 2 Verdicts}
 
-\begin{longtable}{p{0.08\textwidth} p{0.33\textwidth} p{0.20\textwidth} p{0.07\textwidth} p{0.07\textwidth} p{0.07\textwidth}}
+\begin{longtable}{p{0.08\textwidth} p{0.34\textwidth} p{0.20\textwidth} p{0.07\textwidth} p{0.07\textwidth} p{0.07\textwidth}}
 \toprule
 Agent & Role & Verdict & P0 & P1 & P2 \\
 \midrule
 01 & Market and Player Demand & \texttt{NEEDS\_REVISION} & 0 & 10 & 5 \\
 02 & Originality and Series Identity & \texttt{NEEDS\_REVISION} & 0 & 10 & 5 \\
-03 & Math and Volatility & \texttt{NEEDS\_REVISION} & 0 & 10 & 3 \\
-04 & Feature and Mobile UX & \texttt{NEEDS\_REVISION} & 0 & 8 & 3 \\
-05 & Theme, Art, Brand, Story & \texttt{NEEDS\_REVISION} & 0 & 10 & 3 \\
-06 & Compliance, Operator Risk & \texttt{NEEDS\_REVISION} & 0 & 10 & 3 \\
+03 & Math and Volatility & \texttt{NEEDS\_REVISION} & 0 & 10 & 5 \\
+04 & Feature and Mobile UX & \texttt{NEEDS\_REVISION} & 0 & 10 & 5 \\
+05 & Theme, Art, Brand, Story & \texttt{NEEDS\_REVISION} & 0 & 10 & 5 \\
+06 & Compliance, Operator Risk & \texttt{NEEDS\_REVISION} & 0 & 10 & 5 \\
 \bottomrule
 \end{longtable}
 
@@ -58,21 +67,27 @@ Agent & Role & Verdict & P0 & P1 & P2 \\
 \toprule
 Severity & Area & Required Proof \\
 \midrule
-P1 & Title and lobby proof & Five mobile lobby-card variants must prove title, city, feature object, series mark, and Signal Key moment at lobby scale. \\
-P1 & Series identity and Signal Key proof & A Signal Key identity sheet and five in-reel wireframes must prove repeated city-stamp play grammar. \\
-P1 & Math proof package & Per-game identity math cards must add hit-frequency, feature-entry, dry-spell, percentile, max-win, max-exposure, and simulation criteria while retaining \texttt{DESIGN\_TARGET\_NOT\_CERTIFIED}. \\
-P1 & Meter cycles and dependency math & Every meter needs trigger rate, steps, reset/carry behavior, completion cycle, direct award EV, dependency map, and simulation pass/fail rule. \\
-P1 & Portrait mobile UX and pacing & 360x640 and 390x844 portrait HUD proofs plus pacing matrices must prove controls, legal/session reserve, progress events, and animation budget. \\
-P1 & Public adult-code asset review & Public title cards, logos, thumbnails, screenshots, descriptions, listings, free-play promos, and social variants need formal adult-code signoff. \\
-P1 & Tide Exchange differentiation & Title card, portrait HUD, symbol sheet, and copy lint must prove a pressure-door exchange identity instead of treasure, pirate, fishing, creature, or income-coded overlap. \\
-P1 & Crown Garden scope and EV clarity & The bounded five-row cameo matrix, 95th/99th percentile values, max exposure, max cap, and 10-second comprehension proof are still missing. \\
-P1 & Demo/social/free-play deployment & A deployment matrix must separate regulated real-money, demo/free-play, social casino, video promo, and app-store listing variants without misleading prize or wagering framing. \\
-P1 & Production compliance acceptance & Per-game release gates must block feature-buy, autoplay/turbo, multi-game play, false-win celebration, unreviewed jackpot wording, certification claims, and missing help/rules access. \\
+P1 & Title and lobby proof & Artifact produced, pending cold audit. \\
+P1 & Series identity and Signal Key proof & Artifact produced, pending cold audit. \\
+P1 & Math proof package & Artifact produced; simulation not run; pending cold audit. \\
+P1 & Meter cycles and dependency math & Artifact produced; simulation not run; pending cold audit. \\
+P1 & Portrait mobile UX and pacing & Artifact produced, pending cold audit. \\
+P1 & Public adult-code asset review & Artifact produced, pending cold audit. \\
+P1 & Tide Exchange differentiation & Artifact produced, pending cold audit. \\
+P1 & Crown Garden scope and EV clarity & Artifact produced; simulation not run; pending cold audit. \\
+P1 & Demo/social/free-play deployment & Artifact produced, pending cold audit. \\
+P1 & Production compliance acceptance & Artifact produced, pending cold audit. \\
 \bottomrule
 \end{longtable}
 
 \section{Evidence Basis}
 
-The latest Round 2 cold audit used official provider pages, official PDFs, regulator sources, partner/distribution pages, and platform policy pages. Frequently cited sources included NetEnt RTP/hit-frequency/max-payout pages;\footnote{\url{https://netent.com/games/starburst/}}\footnote{\url{https://netent.com/games/wild-bazaar}}\footnote{\url{https://netent.com/games/drive}}\footnote{\url{https://netent.com/games/starburst-galaxy}} Play'n GO and Relax overlap checks;\footnote{\url{https://www.playngo.com/games/track-n\%27-gold}}\footnote{\url{https://www.playngo.com/games/manta-mayhem}}\footnote{\url{https://www.playngo.com/games/hugo-carts}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}}\footnote{\url{https://www.relax-gaming.com/products/casino/sailsoffortune}} Light \& Wonder mobile/operator sources;\footnote{\url{https://igaming.lnw.com/systems/}}\footnote{\url{https://igaming.lnw.com/portfolio/}} UKGC RTS 3, RTS 6, RTS 9, RTS 14, and feature-buy warning material;\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning}}\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games}}\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-9-progressive-jackpot-systems}}\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-14-responsible-product-design}}\footnote{\url{https://www.gamblingcommission.gov.uk/news/article/games-warning-for-online-operators}} ASA/CAP under-18 appeal and enforcement material;\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}}\footnote{\url{https://www.asa.org.uk/type/non_broadcast/code_section/16.html}} Swedish, MGA, AGCO, Google Play, and Apple deployment sources.\footnote{\url{https://www.spelinspektionen.se/globalassets/dokument/engelska/guidelines-for-sifs-2022_3-and-for-chapters-1-and-4-of-lifs-2018_4-maj-2025.pdf}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}\footnote{\url{https://agco.ca/en/lottery-and-gaming/guidance-igaming-operators-identifying-and-supporting-players-risk-harm}}\footnote{\url{https://support.google.com/googleplay/android-developer/answer/9877032?hl=en}}\footnote{\url{https://developer.apple.com/app-store/review/guidelines/}}
+Round 2 used official provider pages, regulator sources, official PDFs, distribution partner pages, and platform policy pages. Key sources included Play'n GO launch and overlap pages;\footnote{\url{https://www.playngo.com/games/primal-rampage}}\footnote{\url{https://www.playngo.com/games/track-n\%27-gold}}\footnote{\url{https://www.playngo.com/games/manta-mayhem}}\footnote{\url{https://www.playngo.com/games/hugo-carts}}\footnote{\url{https://www.playngo.com/games/lawn-n\%27-disorder}} provider series and math references;\footnote{\url{https://www.playngo.com/posts/top-series-slots-at-play-n-go}}\footnote{\url{https://www.playngo.com/series/moon-princess}}\footnote{\url{https://netent.com/games/starburst/}}\footnote{\url{https://netent.com/games/starburst-galaxy}}\footnote{\url{https://netent.com/games/drive}} Relax feature-stack and overlap sources;\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}}\footnote{\url{https://www.relax-gaming.com/products/casino/chipspin}}\footnote{\url{https://www.relax-gaming.com/products/casino/clustertumble}}\footnote{\url{https://www.relax-gaming.com/products/casino/sailsoffortune}} mobile/operator sources;\footnote{\url{https://www.hacksawgaming.com/games/slots}}\footnote{\url{https://igaming.lnw.com/systems/}}\footnote{\url{https://igaming.lnw.com/portfolio/}} and regulator/platform materials for rules, demo/free-play, content marketing, age appeal, player protection, app distribution, and responsible product design.\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning}}\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games}}\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-9-progressive-jackpot-systems}}\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-14-responsible-product-design}}\footnote{\url{https://www.gamblingcommission.gov.uk/news/article/games-warning-for-online-operators}}\footnote{\url{https://www.gamblingcommission.gov.uk/news/article/ai-powered-content-marketing-sweep-to-protect-children}}\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}}\footnote{\url{https://www.asa.org.uk/type/non_broadcast/code_section/16.html}}\footnote{\url{https://www.spelinspektionen.se/globalassets/dokument/engelska/guidelines-for-sifs-2022_3-and-for-chapters-1-and-4-of-lifs-2018_4-maj-2025.pdf}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}\footnote{\url{https://www.agco.ca/sites/default/files/13-018.pdf}}\footnote{\url{https://www.agco.ca/sites/default/files/14-010.pdf}}\footnote{\url{https://support.google.com/googleplay/android-developer/answer/9877032?hl=en}}\footnote{\url{https://developer.apple.com/app-store/review/guidelines/}}\footnote{\url{https://www.playngo.com/social-casino}}
+
+\section{Memory Review}
+
+One justified memory update was applied for Agent 02: public content-marketing, thumbnails, social posts, short videos, app metadata, and lobby/title cards are now originality and series-identity gates, not only compliance gates.
+
+Agent 05 proposed a memory update about a five-second slot-cycle rule. The coordinator rejected it after source checking: current UKGC RTS 14D applies a 2.5-second minimum to slots, while RTS 14G applies 5 seconds to casino games excluding slots.\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-14-responsible-product-design}} No Agent 05 memory update was applied.
 
 \end{document}

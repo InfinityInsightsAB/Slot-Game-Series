@@ -1,0 +1,374 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.85in]{geometry}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+
+\title{Slot Series Lab\\Human Series Readout}
+\author{Infinity Insights AB}
+\date{Owner-facing PDF v0.1 -- 2026-06-05}
+
+\newcommand{\status}{\texttt{DESIGN\_TARGET\_NOT\_CERTIFIED}}
+\newcommand{\rtptarget}{96.20\%}
+\newcommand{\pendingaudit}{\texttt{artifact produced, pending cold audit}}
+
+\begin{document}
+\maketitle
+
+\section{Executive Summary}
+
+This owner-facing readout summarizes the current five-game incumbent series, \textbf{Vaultline: The Five Signal Cities}, from the latest local Slot Series Lab state. It is meant to be easier to read than the full design packet. It does not replace the detailed source documents.
+
+Current status:
+
+\begin{itemize}
+  \item Consensus is \textbf{not reached}.
+  \item The incumbent series remains \texttt{WORKING\_TRACK}, not locked by consensus.
+  \item \textbf{PrizeMarks} remains a \texttt{PROPOSED} seed candidate only.
+  \item No challenger advanced in the latest proof-fixer pass.
+  \item Every game remains at RTP target \rtptarget{} and \status{}.
+  \item The incumbent math packet is \texttt{INTERNALLY\_RECONCILED; NOT AUDIT\_PASSED}; simulation is \texttt{NOT\_RUN}.
+  \item No playable demo was tested. No source is labeled \texttt{DEMO\_TESTED}.
+\end{itemize}
+
+The practical next step is cold audit review of the proof artifacts in \texttt{outputs/proof\_artifacts/latest}. The PDF should not be used as a market-ready, certified, regulator-approved, or operator-approved document.
+
+\section{How To Read The Math}
+
+All RTP tables below are concept allocations. The values are design targets intended to shape volatility, feature pacing, and audit discussion. They are not certified game math. For every feature row, the concept formula used by the math packet is:
+
+\begin{center}
+\textbf{average value = RTP contribution as decimal $\times$ feature cycle}
+\end{center}
+
+The public-source reason for showing RTP together with hit frequency, max payout, and feature load is that provider pages can present similar RTP values with very different volatility and tail profiles.\footnote{\url{https://netent.com/games/starburst/}}\footnote{\url{https://netent.com/games/starburst-galaxy}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}} Operator-facing pages also expose RTP, max exposure, volatility, channel, and game metadata fields.\footnote{\url{https://igaming.lnw.com/portfolio/}}
+
+\section{Current Candidate State}
+
+\begin{longtable}{p{0.22\textwidth} p{0.18\textwidth} p{0.48\textwidth}}
+\toprule
+Candidate & Current Status & Owner Read \\
+\midrule
+Vaultline: The Five Signal Cities & \texttt{WORKING\_TRACK} & Current incumbent. It has the strongest five-world proposition, but all P1 proof rows remain pending cold audit. \\
+PrizeMarks & \texttt{PROPOSED} & Seed only. Shorter lobby wording, but name conflict, prize-language, art/world, math, UX, and deployment risks block promotion. \\
+Future challengers & None advanced & No role agent proposed an evidence-backed challenger in the latest proof-fixer pass. \\
+\bottomrule
+\end{longtable}
+
+\section{Game 1: Vaultline: Neon Harbor}
+
+\subsection{Plain Summary}
+
+Neon Harbor is the approachable opener. The player reads an adult night-harbor world: rain-lit docks, signal buoys, glass terminals, and a beacon that reacts when Signal Keys or buoys appear. The player promise is simple: collect signal buoys, light the Harbor Beacon, and trigger restrained respins or free spins.
+
+\subsection{Core Mechanics}
+
+\begin{itemize}
+  \item 5x3 reel layout.
+  \item Signal Buoy collect.
+  \item Harbor Beacon meter.
+  \item Harbor Hold Respins.
+  \item Free Spins with Beacon Multiplier.
+\end{itemize}
+
+\subsection{Math Table}
+
+RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Low-Medium. Math proof status: \texttt{INTERNALLY\_RECONCILED; NOT AUDIT\_PASSED}.
+
+\begin{longtable}{p{0.23\textwidth} p{0.12\textwidth} p{0.16\textwidth} p{0.15\textwidth} p{0.24\textwidth}}
+\toprule
+Bucket & RTP & Cycle & Average Value & Owner Note \\
+\midrule
+Line/Ways Wins & 69.30\% & Every spin & Base texture & Frequent small and medium base wins. \\
+Signal Buoy Collects & 5.70\% & 1 in 80 & 4.56x & Paid buoy pulse and visible beacon progress. \\
+Harbor Hold Respins & 8.20\% & 1 in 145 & 11.89x & Main low-to-mid respin event. \\
+Free Spins & 11.00\% & 1 in 220 & 24.20x & Beacon Multiplier climax. \\
+Interaction Reserve & 2.00\% & N/A & N/A & Meter/direct-trigger overlap, locked-buoy uplift, multiplier uplift, cap rounding. \\
+\midrule
+Total & 96.20\% & -- & -- & Concept target only. \\
+\bottomrule
+\end{longtable}
+
+\subsection{Feel And Audit Notes}
+
+\begin{longtable}{p{0.32\textwidth} p{0.56\textwidth}}
+\toprule
+Field & Current Target \\
+\midrule
+Overall hit frequency & 28.0\% to 32.0\% of spins. \\
+Base hit frequency & 24.0\% to 28.0\% of spins. \\
+Meaningful-hit target & At least 10.5\% of spins return more than 1.0x or produce visible feature progress. \\
+Feature-entry band & Any major feature 1 in 80 to 95; Harbor Hold 1 in 135 to 160; Free Spins 1 in 200 to 240. \\
+Dry-spell target & P95 no-hit spell at or below 11 spins; P99 at or below 18 spins. \\
+Max-win band and exposure & 800x to 1,500x; hard cap at or below 1,500x stake. \\
+Proof status & \pendingaudit{}. Simulation not run. \\
+\bottomrule
+\end{longtable}
+
+Primary unresolved audit note: confirm the Beacon Flash or prism-buoy visual gives Neon Harbor a first-memory signature without adding a second meter or a new RTP bucket.
+
+\section{Game 2: Vaultline: Ember Station}
+
+\subsection{Plain Summary}
+
+Ember Station is the industrial rail-terminal game. The player reads geothermal infrastructure, obsidian platforms, molten signal rails, brass machinery, and premium commuter energy. The player promise is: collect Spark Tickets, charge the Station Gauge, and trigger charged rail states or respins.
+
+\subsection{Core Mechanics}
+
+\begin{itemize}
+  \item 5x3 layout plus slim signal reel.
+  \item Spark Ticket collect.
+  \item Station Gauge.
+  \item Charged Rail Respins.
+  \item Free Spins with Route Heat ladder.
+\end{itemize}
+
+\subsection{Math Table}
+
+RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Medium. Math proof status: \texttt{INTERNALLY\_RECONCILED; NOT AUDIT\_PASSED}.
+
+\begin{longtable}{p{0.23\textwidth} p{0.12\textwidth} p{0.16\textwidth} p{0.15\textwidth} p{0.24\textwidth}}
+\toprule
+Bucket & RTP & Cycle & Average Value & Owner Note \\
+\midrule
+Line/Ways Wins & 64.00\% & Every spin & Base texture & Medium base contribution. \\
+Spark Ticket Charges & 6.50\% & 1 in 70 & 4.55x & One-spin charged rail value. \\
+Charged Rail Respins & 9.80\% & 1 in 155 & 15.19x & Main respin event. \\
+Free Spins & 12.40\% & 1 in 240 & 29.76x & Route Heat ladder value. \\
+Interaction Reserve & 3.50\% & N/A & N/A & Charged-rail uplift, Route Heat/free-spin uplift, signal-reel overlap, cap rounding. \\
+\midrule
+Total & 96.20\% & -- & -- & Concept target only. \\
+\bottomrule
+\end{longtable}
+
+\subsection{Feel And Audit Notes}
+
+\begin{longtable}{p{0.32\textwidth} p{0.56\textwidth}}
+\toprule
+Field & Current Target \\
+\midrule
+Overall hit frequency & 25.0\% to 29.0\% of spins. \\
+Base hit frequency & 20.0\% to 24.0\% of spins. \\
+Meaningful-hit target & At least 9.0\% of spins return more than 1.0x or produce visible feature progress. \\
+Feature-entry band & Any major feature 1 in 88 to 108. \\
+Dry-spell target & P95 no-hit spell at or below 14 spins; P99 at or below 22 spins. \\
+Max-win band and exposure & 1,500x to 2,500x; hard cap at or below 2,500x stake. \\
+Proof status & \pendingaudit{}. Simulation not run. \\
+\bottomrule
+\end{longtable}
+
+Primary unresolved audit note: prove the slim signal reel is a transient feature input tied to one Station Gauge, not a second permanent meter. Ember must avoid rail/gold/vault-train overlap with current public slot pages.\footnote{\url{https://www.playngo.com/games/track-n\%27-gold}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}}
+
+\section{Game 3: Vaultline: Moon Circuit}
+
+\subsection{Plain Summary}
+
+Moon Circuit is the adult rooftop-racing title. The player reads chrome road lines, lunar towers, timing pylons, skyline silhouettes, and route-control UI. The player promise is: land Drift Wilds, collect lap markers, move through the circuit, and open controlled free spins.
+
+\subsection{Core Mechanics}
+
+\begin{itemize}
+  \item 5x4 ways layout.
+  \item Moving Drift Wilds.
+  \item Lap Marker collect meter.
+  \item Lap Multiplier events.
+  \item Free Spins with lap multiplier.
+\end{itemize}
+
+\subsection{Math Table}
+
+RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Low-Medium. Math proof status: \texttt{INTERNALLY\_RECONCILED; NOT AUDIT\_PASSED}.
+
+\begin{longtable}{p{0.23\textwidth} p{0.12\textwidth} p{0.16\textwidth} p{0.15\textwidth} p{0.24\textwidth}}
+\toprule
+Bucket & RTP & Cycle & Average Value & Owner Note \\
+\midrule
+Line/Ways Wins & 71.40\% & Every spin & Base texture & Highest base texture in the series. \\
+Drift Wild Movement & 4.70\% & 1 in 60 & 2.82x & Frequent movement value. \\
+Lap Multiplier Events & 6.50\% & 1 in 130 & 8.45x & Visible lap progression. \\
+Free Spins & 10.80\% & 1 in 260 & 28.08x & Controlled route climax. \\
+Interaction Reserve & 2.80\% & N/A & N/A & Drift Wild continuation, lap/free-spin uplift, same-spin overlap, cap rounding. \\
+\midrule
+Total & 96.20\% & -- & -- & Concept target only. \\
+\bottomrule
+\end{longtable}
+
+\subsection{Feel And Audit Notes}
+
+\begin{longtable}{p{0.32\textwidth} p{0.56\textwidth}}
+\toprule
+Field & Current Target \\
+\midrule
+Overall hit frequency & 28.0\% to 32.0\% of spins. \\
+Base hit frequency & 24.0\% to 28.0\% of spins. \\
+Meaningful-hit target & At least 10.5\% of spins return more than 1.0x or produce visible feature progress. \\
+Feature-entry band & Any lap/free-spin feature 1 in 78 to 96. \\
+Dry-spell target & P95 no-hit spell at or below 11 spins; P99 at or below 18 spins. \\
+Max-win band and exposure & 800x to 1,500x; hard cap at or below 1,500x stake. \\
+Proof status & \pendingaudit{}. Simulation not run. \\
+\bottomrule
+\end{longtable}
+
+Primary unresolved audit note: public art and copy must prove adult rooftop time-trial tone and avoid toy-car, kart, mascot, school/team, and youth-slang cues.\footnote{\url{https://www.playngo.com/games/hugo-carts}}\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}}
+
+\section{Game 4: Vaultline: Tide Exchange}
+
+\subsection{Plain Summary}
+
+Tide Exchange is the underwater pressure-vault title. The player reads a glass-domed exchange hall, pressure doors, vault ledgers, ticker rails, and pearl-index keys. The player promise is: collect pearl-index keys, open chamber doors, and trigger chamber respins or free spins.
+
+\subsection{Core Mechanics}
+
+\begin{itemize}
+  \item 6x4 ways layout.
+  \item Pearl-index key collection.
+  \item Chamber door state.
+  \item Chamber Respins.
+  \item Free Spins with chamber map modifiers.
+\end{itemize}
+
+\subsection{Math Table}
+
+RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Medium. Math proof status: \texttt{INTERNALLY\_RECONCILED; NOT AUDIT\_PASSED}.
+
+\begin{longtable}{p{0.23\textwidth} p{0.12\textwidth} p{0.16\textwidth} p{0.15\textwidth} p{0.24\textwidth}}
+\toprule
+Bucket & RTP & Cycle & Average Value & Owner Note \\
+\midrule
+Line/Ways Wins & 65.50\% & Every spin & Base texture & Balanced base contribution. \\
+Pearl-Index Key Collects & 7.10\% & 1 in 75 & 5.33x & Key progress and small reveals. \\
+Chamber Respins & 9.10\% & 1 in 170 & 15.47x & Main chamber event. \\
+Free Spins & 11.00\% & 1 in 245 & 26.95x & Chamber map value. \\
+Interaction Reserve & 3.50\% & N/A & N/A & Chamber-map line uplift, key/respin overlap, pearl-index/free-spin uplift, cap rounding. \\
+\midrule
+Total & 96.20\% & -- & -- & Concept target only. \\
+\bottomrule
+\end{longtable}
+
+\subsection{Feel And Audit Notes}
+
+\begin{longtable}{p{0.32\textwidth} p{0.56\textwidth}}
+\toprule
+Field & Current Target \\
+\midrule
+Overall hit frequency & 25.0\% to 29.0\% of spins. \\
+Base hit frequency & 21.0\% to 25.0\% of spins. \\
+Meaningful-hit target & At least 9.0\% of spins return more than 1.0x or produce visible feature progress. \\
+Feature-entry band & Any major feature 1 in 92 to 112. \\
+Dry-spell target & P95 no-hit spell at or below 14 spins; P99 at or below 22 spins. \\
+Max-win band and exposure & 1,500x to 2,500x; hard cap at or below 2,500x stake. \\
+Proof status & \pendingaudit{}. Simulation not run. \\
+\bottomrule
+\end{longtable}
+
+Primary unresolved audit note: Tide must stay exchange-vault first and avoid treasure, pirate, fishing, cute sea-creature, income, investment, profit, yield, guaranteed, and financial-solution language.\footnote{\url{https://www.playngo.com/games/manta-mayhem}}\footnote{\url{https://www.relax-gaming.com/products/casino/sailsoffortune}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}\footnote{\url{https://www.asa.org.uk/type/non_broadcast/code_section/16.html}}
+
+\section{Game 5: Vaultline: Crown Garden}
+
+\subsection{Plain Summary}
+
+Crown Garden is the finale. The player reads an adult rooftop glasshouse, skyline gala, architectural vines, gem flowers, and city-stamp cameos. The player promise is: collect Bloom Sigils or City Stamps, keep one active cameo modifier at a time, trigger Signal Respins, and reach Five Key Free Spins.
+
+\subsection{Core Mechanics}
+
+\begin{itemize}
+  \item 6x4 ways layout.
+  \item Garden Bloom meter.
+  \item One active City Stamp cameo modifier at a time.
+  \item Signal Respins.
+  \item Five Key Free Spins with controlled modifier rotation.
+\end{itemize}
+
+\subsection{Math Table}
+
+RTP target: \rtptarget{}. Status: \status{}. Intended volatility: Medium. Math proof status: \texttt{INTERNALLY\_RECONCILED; NOT AUDIT\_PASSED}.
+
+\begin{longtable}{p{0.23\textwidth} p{0.12\textwidth} p{0.16\textwidth} p{0.15\textwidth} p{0.24\textwidth}}
+\toprule
+Bucket & RTP & Cycle & Average Value & Owner Note \\
+\midrule
+Line/Ways Wins & 62.50\% & Every spin & Base texture & Lower base RTP, still intended not to feel dead. \\
+City Cameo Modifiers & 7.80\% & 1 in 90 & 7.02x & One simple modifier at a time. \\
+Signal Respins & 9.20\% & 1 in 170 & 15.64x & Main bloom respin event. \\
+Free Spins & 12.70\% & 1 in 260 & 33.02x & Five Key Bloom climax. \\
+Interaction Reserve & 4.00\% & N/A & N/A & Cameo/base uplift, respin/free-spin overlap, one-active-modifier conflict conversion, cap and tail suppression. \\
+\midrule
+Total & 96.20\% & -- & -- & Concept target only. \\
+\bottomrule
+\end{longtable}
+
+\subsection{Feel And Audit Notes}
+
+\begin{longtable}{p{0.32\textwidth} p{0.56\textwidth}}
+\toprule
+Field & Current Target \\
+\midrule
+Overall hit frequency & 24.0\% to 28.0\% of spins. \\
+Base hit frequency & 20.0\% to 23.0\% of spins. \\
+Meaningful-hit target & At least 8.5\% of spins return more than 1.0x or produce visible feature progress. \\
+Feature-entry band & Any major feature 1 in 95 to 120. \\
+Dry-spell target & P95 no-hit spell at or below 15 spins; P99 at or below 24 spins. \\
+Max-win band and exposure & 2,000x to 3,000x; hard cap at or below 3,000x stake. \\
+Proof status & \pendingaudit{}. Simulation not run. \\
+\bottomrule
+\end{longtable}
+
+Primary unresolved audit note: cold audit must verify one active modifier, 95th/99th percentile bounds, max exposure, fail-safes, and 10-second new-player comprehension. Crown must avoid uncontrolled sequel feature stacking.\footnote{\url{https://netent.com/games/starburst-galaxy}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}}\footnote{\url{https://www.relax-gaming.com/products/casino/chipspin}}\footnote{\url{https://www.relax-gaming.com/products/casino/clustertumble}}
+
+\section{Owner Checklist Before Approval}
+
+\begin{longtable}{p{0.30\textwidth} p{0.58\textwidth}}
+\toprule
+Gate & Current Read \\
+\midrule
+Consensus & False. Do not approve until the AGENTS.md criteria are met. \\
+Candidate lock & None. Vaultline is a working track, PrizeMarks is proposed only. \\
+Math & Internally reconciled at concept level, not simulation-passed or certified. \\
+Mobile proof & Artifacts exist for portrait HUDs and pacing; cold audit must accept them. \\
+Adult-code proof & Artifacts exist for public assets; cold audit must accept them before external use. \\
+Deployment & Matrix exists; regulated, demo/free-play, social, video, app-store, and operator lobby variants remain separated. \\
+Production release & Checklists exist; no feature buy, autoplay/turbo/quick spin/slam stop, multi-game play, false-win celebration, unsupported jackpot wording, certification claim, or misleading prize/income copy may be introduced. \\
+\bottomrule
+\end{longtable}
+
+\section{Source Register}
+
+\begin{longtable}{p{0.42\textwidth} p{0.20\textwidth} p{0.28\textwidth}}
+\toprule
+Source & Observation Status & Use In This Readout \\
+\midrule
+\url{https://www.playngo.com/games/primal-rampage} & OFFICIAL\_PAGE\_RESEARCHED & Launch-page packaging benchmark. \\
+\url{https://www.playngo.com/games/track-n\%27-gold} & OFFICIAL\_PAGE\_RESEARCHED & Ember rail/signal/vault overlap screen. \\
+\url{https://www.playngo.com/games/manta-mayhem} & OFFICIAL\_PAGE\_RESEARCHED & Tide underwater/creature/treasure overlap screen. \\
+\url{https://www.playngo.com/posts/top-series-slots-at-play-n-go} & OFFICIAL\_PAGE\_RESEARCHED & Series identity benchmark. \\
+\url{https://www.playngo.com/series/moon-princess} & OFFICIAL\_PAGE\_RESEARCHED & Connected series benchmark. \\
+\url{https://netent.com/games/starburst/} & OFFICIAL\_PAGE\_RESEARCHED & Low-complexity math and feature benchmark. \\
+\url{https://netent.com/games/starburst-galaxy} & OFFICIAL\_PAGE\_RESEARCHED & Feature-stack and tail-risk benchmark. \\
+\url{https://www.relax-gaming.com/products/casino/moneytrain4} & OFFICIAL\_PAGE\_RESEARCHED & High-tail feature-stack caution. \\
+\url{https://www.relax-gaming.com/products/casino/chipspin} & OFFICIAL\_PAGE\_RESEARCHED & Feature-stack caution. \\
+\url{https://www.relax-gaming.com/products/casino/clustertumble} & OFFICIAL\_PAGE\_RESEARCHED & Finale/sequel scope caution. \\
+\url{https://igaming.lnw.com/systems/} & PARTNER\_PAGE\_RESEARCHED & Operator/mobile framework and launch support context. \\
+\url{https://igaming.lnw.com/portfolio/} & PARTNER\_PAGE\_RESEARCHED & Operator metadata, RTP, volatility, and max exposure fields. \\
+\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning} & REGULATOR\_SOURCE\_RESEARCHED & Rules, current state, RTP/likelihood, and prize clarity. \\
+\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games} & REGULATOR\_SOURCE\_RESEARCHED & Demo/free-play equivalence and labeling. \\
+\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-14-responsible-product-design} & REGULATOR\_SOURCE\_RESEARCHED & Responsible product design and speed/false-win controls. \\
+\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html} & REGULATOR\_SOURCE\_RESEARCHED & Under-18 appeal review for names and public assets. \\
+\url{https://www.asa.org.uk/type/non_broadcast/code_section/16.html} & REGULATOR\_SOURCE\_RESEARCHED & Gambling marketing and financial-solution language. \\
+\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/} & REGULATOR\_SOURCE\_RESEARCHED & Player protection and no income framing. \\
+\url{https://support.google.com/googleplay/android-developer/answer/9877032?hl=en} & PARTNER\_PAGE\_RESEARCHED & App/social-casino listing controls. \\
+\url{https://developer.apple.com/app-store/review/guidelines/} & PARTNER\_PAGE\_RESEARCHED & App metadata, screenshots, licensing, and georestriction. \\
+\url{https://www.playngo.com/social-casino} & OFFICIAL\_PAGE\_RESEARCHED & Social-casino separation. \\
+\url{https://vaultline.co/about-us} & OFFICIAL\_PAGE\_RESEARCHED & Vaultline name-risk screen. \\
+\url{https://www.vaultline.site/} & OFFICIAL\_PAGE\_RESEARCHED & Vaultline name-risk screen. \\
+\url{https://find-and-update.company-information.service.gov.uk/company/07021065} & REGULATOR\_SOURCE\_RESEARCHED & PrizeMarks/Prizemark name-risk screen. \\
+\bottomrule
+\end{longtable}
+
+\section{Local Project Sources}
+
+This PDF was also compiled from local project files: \texttt{outputs/latest\_status.md}, \texttt{outputs/candidate\_register.md}, \texttt{outputs/unresolved\_flaws.md}, \texttt{outputs/proof\_artifacts/latest/proof\_pack\_index.md}, \texttt{outputs/proof\_artifacts/latest/math\_invariant\_packet.md}, and \texttt{research/proof\_fixer\_sources.md}. These local files are project evidence, not public certification or legal clearance.
+
+\end{document}

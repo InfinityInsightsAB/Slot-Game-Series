@@ -8,7 +8,7 @@
 
 \title{Slot Series Lab\\Research Brief}
 \author{Infinity Insights AB}
-\date{Round 2 cold audit v0.5 -- 2026-06-04}
+\date{Round 1 research revision v0.6 -- 2026-06-05}
 
 \begin{document}
 \maketitle
@@ -129,6 +129,22 @@ Finding & Evidence Sources & Design Implication \\
 The current direction is still viable but proof-blocked. & \url{https://www.playngo.com/posts/top-series-slots-at-play-n-go}; \url{https://netent.com/games/gonzos-quest/}; \url{https://igaming.lnw.com/systems/} & Do not replace the Vaultline wrapper yet; build title/lobby cards, Signal Key wireframes, mobile HUDs, and operator proof artifacts. \\
 P1 blockers remain concentrated in proof, not RTP arithmetic. & \url{https://netent.com/games/starburst/}; \url{https://netent.com/games/starburst-galaxy}; \url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning} & Keep every game at \texttt{DESIGN\_TARGET\_NOT\_CERTIFIED} and add hit frequency, max exposure, meter cycles, dependency maps, and outcome percentiles before approval. \\
 Public-facing assets and deployment surfaces remain material risks. & \url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}; \url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games}; \url{https://support.google.com/googleplay/android-developer/answer/9877032?hl=en}; \url{https://developer.apple.com/app-store/review/guidelines/} & Complete adult-code signoffs, deployment matrix, and production compliance acceptance checklist before any approval attempt. \\
+\bottomrule
+\end{longtable}
+
+\section{2026-06-05 Round 1 Research Revision Finding}
+
+Six 2026-06-05 Round 1 agents completed fresh research for \texttt{outputs/daily\_runs/2026-06-05/run-001}. No agent claimed playable demo testing. All six returned \texttt{NEEDS\_REVISION}, no P0 flaw, and no evidence-backed better full-series direction than \textbf{Vaultline: The Five Signal Cities}. All five games remain at RTP target 96.20\% and \texttt{DESIGN\_TARGET\_NOT\_CERTIFIED}.
+
+\begin{longtable}{p{0.22\textwidth} p{0.30\textwidth} p{0.36\textwidth}}
+\toprule
+Finding & Evidence Sources & Design Implication \\
+\midrule
+Current launch-page proof is asset-led, not prose-led. & \url{https://www.playngo.com/games/primal-rampage}; \url{https://www.playngo.com/games/track-n\%27-gold}; \url{https://www.playngo.com/games/manta-mayhem}; \url{https://igaming.lnw.com/systems/} & Keep title/lobby cards, mobile screenshots/HUDs, feature-object thumbnails, and operator metadata as P1 proof artifacts. \\
+External-use assets now include organic social, short video, thumbnails, app/store metadata, and free-play copy. & \url{https://www.gamblingcommission.gov.uk/news/article/ai-powered-content-marketing-sweep-to-protect-children}; \url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}; \url{https://developer.apple.com/app-store/review/guidelines/} & Adult-code review must cover public marketing surfaces before any external use, not only in-game art. \\
+Compliant cycle cadence is part of math and UX proof. & \url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-14-responsible-product-design}; \url{https://www.spelinspektionen.se/globalassets/dokument/engelska/guidelines-for-sifs-2022_3-and-for-chapters-1-and-4-of-lifs-2018_4-maj-2025.pdf} & Pacing matrices must test progress events, meaningful hits, dry-spell limits, and animations without turbo, quick-spin, slam-stop, or false-win celebration. \\
+Tide Exchange and Crown Garden remain the highest artifact-risk titles. & \url{https://www.playngo.com/games/manta-mayhem}; \url{https://www.relax-gaming.com/products/casino/sailsoffortune}; \url{https://netent.com/games/starburst-galaxy}; \url{https://www.relax-gaming.com/products/casino/moneytrain4}; \url{https://www.relax-gaming.com/products/casino/clustertumble} & Tide needs exchange/vault symbol and copy lint proof; Crown needs bounded cameo matrix, percentile outcomes, max exposure, and a 10-second comprehension test. \\
+Social/free-play copy needs hard separation from regulated real-money deployment. & \url{https://www.playngo.com/social-casino}; \url{https://support.google.com/googleplay/android-developer/answer/9877032?hl=en}; \url{https://developer.apple.com/app-store/review/guidelines/}; \url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games} & Ban cash prizes, crypto, sweepstakes, stakes, deposits, wagering, redemptions, real-money CTAs, and unlicensed real-money app framing from social/free-play artifacts. \\
 \bottomrule
 \end{longtable}
 

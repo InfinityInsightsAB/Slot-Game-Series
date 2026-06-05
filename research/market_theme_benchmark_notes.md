@@ -74,6 +74,17 @@ All six run-002 Round 1 agents found no evidence-backed better full-series direc
 | Adult-code review now needs social/video/app-store coverage, not only in-game art coverage. | https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html; https://www.asa.org.uk/resource/enforcement-notice-gambling-ads-with-strong-appeal-to-under-18s.html | T0 | REGULATOR_SOURCE_RESEARCHED | Add social/video promo, free-play copy, and app-store metadata to the adult-code signoff. |
 | Operator-facing brand kits reduce the risk that production reintroduces banned motifs or misleading deployment copy. | https://igaming.lnw.com/systems/; https://support.google.com/googleplay/android-developer/answer/9877032?hl=en; https://developer.apple.com/app-store/review/guidelines/ | T2 | PARTNER_PAGE_RESEARCHED | Create handoff kits with logo lockups, Signal Key/stamp specs, symbol-size rules, safe zones, banned motif lists, deployment labels, and jurisdiction toggles. |
 
+## Round 1 Run-001 Findings - 2026-06-05
+
+All six 2026-06-05 Round 1 agents found no evidence-backed better full-series direction than `Vaultline: The Five Signal Cities`, but all six returned `NEEDS_REVISION`. No agent claimed `DEMO_TESTED`. Raw agent counts were 0 P0, 52 P1, and 25 P2 before coordinator consolidation.
+
+| Finding | Source URL | Tier | Observation Status | Project Use |
+|---|---|---:|---|---|
+| Current public launch pages reinforce that market proof is asset-led: title, release context, desktop/mobile screenshots, symbols, feature promise, and free-play entry must be planned as part of the concept. | https://www.playngo.com/games/primal-rampage; https://www.playngo.com/games/track-n%27-gold; https://www.playngo.com/games/manta-mayhem; https://www.playngo.com/games/granny%27s-wild | T1 | OFFICIAL_PAGE_RESEARCHED | Keep five-second lobby/title-card tests and mobile screenshot-style proofs as P1 gates. |
+| Ember Station moved from an art-density note to a standing originality stress test because current official rail pages use trains, signals, rails, vaults, unlocks, Hold'n Win, and feature-train language. | https://www.playngo.com/games/track-n%27-gold; https://www.relax-gaming.com/products/casino/moneytrain4 | T1 | OFFICIAL_PAGE_RESEARCHED | Ember proof must read as geothermal signal infrastructure with one Station Gauge input, not train/vault adventure. |
+| Public metadata, social posts, short videos, thumbnails, and app/store listings are now explicit market and originality gates. | https://www.gamblingcommission.gov.uk/news/article/ai-powered-content-marketing-sweep-to-protect-children; https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html; https://developer.apple.com/app-store/review/guidelines/ | T0/T2 | REGULATOR_SOURCE_RESEARCHED / PARTNER_PAGE_RESEARCHED | Expand adult-code signoff to all external-use surfaces, not only in-game art. |
+| Social/free-play positioning needs a hard lint list so public materials stay entertainment-only and separated from regulated real-money deployment. | https://www.playngo.com/social-casino; https://support.google.com/googleplay/android-developer/answer/9877032?hl=en; https://developer.apple.com/app-store/review/guidelines/ | T1/T2 | OFFICIAL_PAGE_RESEARCHED / PARTNER_PAGE_RESEARCHED | Ban cash prizes, crypto, sweepstakes, stakes, deposits, wagering, redemptions, real-money CTAs, and unlicensed real-money app framing in social/free-play assets. |
+
 ## Required Market Proof Artifacts
 
 | Artifact | Applies To | Acceptance Test |

@@ -34,3 +34,10 @@ The series may borrow the design lesson "polished, mobile-readable, not absurdly
 |---|---|---:|---|---|---|
 | Fantasma remains a benchmark boundary, not a creative source to imitate. | https://igaming.lnw.com/studios/fantasma/ | T2 | PARTNER_PAGE_RESEARCHED | 2026-06-04 | Agent 02 rechecked fire/titan adjacency while keeping Ember Station away from fire-god, forge, and Fantasma-style copying. |
 | One-handed and vertical-screen proof should be paired with broader mobile evidence. | https://www.fantasmagames.com/wp-content/uploads/2022/04/Fantasma-Games-AB-Annual-Report-21.pdf; https://www.hacksawgaming.com/games/slots | T1 | OFFICIAL_PDF_SHEET_RESEARCHED / OFFICIAL_PAGE_RESEARCHED | 2026-06-04 | Run-002 reaffirmed 360x640 and 390x844 HUD proofs as mandatory before UX or art approval. |
+
+## Round 1 Run-001 Guardrail Update - 2026-06-05
+
+| Claim | Source URL | Tier | Observation Status | Retrieved Date | Notes |
+|---|---|---:|---|---|---|
+| Fantasma remains only a light mobile-first/repeat-play benchmark, not a creative target or art style reference. | https://igaming.lnw.com/studios/fantasma/ | T2 | PARTNER_PAGE_RESEARCHED | 2026-06-05 | Agents reused Fantasma only as a boundary source while current proof gates focused on Vaultline's own Signal Key/stamp grammar. |
+| Portrait proof now includes compliance and external-preview requirements, not just one-handed layout. | https://www.hacksawgaming.com/games/slots; https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-14-responsible-product-design; https://www.gamblingcommission.gov.uk/news/article/ai-powered-content-marketing-sweep-to-protect-children | T0/T1 | OFFICIAL_PAGE_RESEARCHED / REGULATOR_SOURCE_RESEARCHED | 2026-06-05 | HUDs must reserve responsible-gaming/session/legal space, and external screenshots/videos/app metadata must pass adult-code review before use. |

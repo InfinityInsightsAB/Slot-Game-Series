@@ -9,7 +9,7 @@
 
 \title{Slot Series Lab\\Main Series Document}
 \author{Infinity Insights AB}
-\date{Round 2 cold audit v0.5 -- 2026-06-04}
+\date{Proof fixer v0.7 -- 2026-06-05}
 
 \newcommand{\status}{\texttt{DESIGN\_TARGET\_NOT\_CERTIFIED}}
 \newcommand{\rtptarget}{96.20\%}
@@ -55,7 +55,7 @@ Compliance review is concept-level only. Regulator sources such as UKGC remote t
 
 \subsection{Round 1 Fresh Source Register}
 
-Round 1 agents completed fresh research on 2026-06-03 and completed fresh research rechecks on 2026-06-04, including run-002. No agent claimed playable demo testing. The following source-status table records the main evidence merged into this human document.
+Round 1 agents completed fresh research on 2026-06-03, completed fresh research rechecks on 2026-06-04, and completed a new six-agent Round 1 research/revision pass on 2026-06-05 in \texttt{outputs/daily\_runs/2026-06-05/run-001}. No agent claimed playable demo testing. The following source-status table records the main evidence merged into this human document.
 
 \begin{longtable}{p{0.34\textwidth} p{0.09\textwidth} p{0.22\textwidth} p{0.25\textwidth}}
 \toprule
@@ -90,6 +90,9 @@ Source & Tier & Observation Status & Project Use \\
 \url{https://www.spelinspektionen.se/globalassets/dokument/engelska/guidelines-for-sifs-2022_3-and-for-chapters-1-and-4-of-lifs-2018_4-maj-2025.pdf} & T0 & OFFICIAL\_PDF\_SHEET\_RESEARCHED & Responsible-gaming UI, session time, game-name display, round duration, and misleading near-win/player-choice lens. \\
 \url{https://agco.ca/en/lottery-and-gaming/guidance-igaming-operators-identifying-and-supporting-players-risk-harm} & T0 & REGULATOR\_SOURCE\_RESEARCHED & Operator player-risk monitoring and support lens. \\
 \url{https://www.mga.org.mt/faqs/where-should-the-game-rules-for-online-games-be-displayed/} & T0 & REGULATOR\_SOURCE\_RESEARCHED & One-click online-game rules accessibility lens. \\
+\url{https://www.playngo.com/games/primal-rampage} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Current launch-page packaging check for title, screenshot, symbol, feature-promise, and free-play presentation expectations. \\
+\url{https://www.relax-gaming.com/products/casino/clustertumble} & T1 & OFFICIAL\_PAGE\_RESEARCHED & Series-continuation and high-tail feature-scope caution for Crown Garden. \\
+\url{https://www.gamblingcommission.gov.uk/news/article/ai-powered-content-marketing-sweep-to-protect-children} & T0 & REGULATOR\_SOURCE\_RESEARCHED & 2026 content-marketing sweep source for social, short-video, thumbnail, and app-store metadata adult-code gates. \\
 \bottomrule
 \end{longtable}
 
@@ -153,7 +156,7 @@ The default regulated-market concept envelope is:
 
 \subsection{Round 1 Recheck Proof Package}
 
-The 2026-06-04 Round 1 research/revision pass returned six \texttt{NEEDS\_REVISION} verdicts, no P0 flaws, and no evidence-backed better full-series direction. Consensus remains false because proof artifacts are still missing.
+The 2026-06-04 Round 1 research/revision pass returned six \texttt{NEEDS\_REVISION} verdicts, no P0 flaws, and no evidence-backed better full-series direction. The 2026-06-05 Round 1 pass returned the same strategic result: all six role agents reviewed the whole five-game series, completed fresh allowed-source research, made no \texttt{DEMO\_TESTED} claim, found no P0 flaw, found no evidence-backed better full-series direction, and kept every game at \rtptarget{} and \status{}. Consensus remains false because proof artifacts are still missing.
 
 Before any later audit can approve the series, the proof package must include:
 
@@ -171,6 +174,25 @@ Before any later audit can approve the series, the proof package must include:
 \end{itemize}
 
 The deployment matrix must keep demo/free-play and social-casino positioning separate from regulated real-money deployment. Social/free-play materials must not imply cash prizes, crypto, sweepstakes, stakes, deposits, wagering, redemptions, or real-money calls to action, and edited or boosted demonstration footage must be labeled.\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}\footnote{\url{https://www.agco.ca/sites/default/files/14-010.pdf}}\footnote{\url{https://support.google.com/googleplay/android-developer/answer/9877032?hl=en}}\footnote{\url{https://developer.apple.com/app-store/review/guidelines/}}\footnote{\url{https://www.playngo.com/social-casino}}
+
+\subsection{2026-06-05 Round 1 Research Revision Additions}
+
+The 2026-06-05 agents did not replace the Vaultline direction. They strengthened four gates:
+
+\begin{itemize}
+  \item Launch-page proof is now explicitly asset-led: title, release context, desktop/mobile screenshots, symbols, feature promise, and free-play presentation must be planned before market approval.\footnote{\url{https://www.playngo.com/games/primal-rampage}}\footnote{\url{https://www.playngo.com/games/track-n\%27-gold}}\footnote{\url{https://igaming.lnw.com/systems/}}
+  \item Content marketing, organic social posts, short videos, thumbnails, and app/store metadata require adult-code signoff before external use.\footnote{\url{https://www.gamblingcommission.gov.uk/news/article/ai-powered-content-marketing-sweep-to-protect-children}}\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}}
+  \item Legal cycle cadence and responsible-product display rules are math inputs: progress frequency, meaningful hits, dry-spell limits, and animation budgets must work without turbo, quick-spin, slam-stop, or false-win celebration.\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-14-responsible-product-design}}\footnote{\url{https://www.spelinspektionen.se/globalassets/dokument/engelska/guidelines-for-sifs-2022_3-and-for-chapters-1-and-4-of-lifs-2018_4-maj-2025.pdf}}
+  \item Social/free-play copy needs a hard lint: no cash prizes, crypto, sweepstakes, stakes, deposits, wagering, redemptions, real-money calls to action, or unlicensed/geographically unrestricted real-money app framing.\footnote{\url{https://www.playngo.com/social-casino}}\footnote{\url{https://support.google.com/googleplay/android-developer/answer/9877032?hl=en}}\footnote{\url{https://developer.apple.com/app-store/review/guidelines/}}
+\end{itemize}
+
+\subsection{2026-06-05 Proof Fixer Pack}
+
+The 2026-06-05 proof-fixer phase produced concrete text artifacts in \texttt{outputs/proof\_artifacts/2026-06-05/run-001} and mirrored them to \texttt{outputs/proof\_artifacts/latest}. This phase used exactly six project role agents and produced lobby/title cards, operator metadata, source-of-truth and identity sheets, name-conflict screens, math cards, meter dependency maps, portrait HUD wireframes, pacing matrices, art/story bibles, title-card concepts, Crown Garden cameo controls, adult-code signoff, deployment matrix, release checklist, rules clarity checklist, and naming safety gates.
+
+These artifacts are not consensus approval. The cold audit must still review them before any P1 row can close. The candidate register remains neutral: \textbf{Vaultline: The Five Signal Cities} is the incumbent \texttt{WORKING\_TRACK}, \textbf{PrizeMarks} remains \texttt{PROPOSED}, and no new challenger advanced. The incumbent math packet is marked \texttt{INTERNALLY\_RECONCILED; NOT AUDIT\_PASSED}; simulation has not run; every game remains \rtptarget{} and \status{}.
+
+The proof-fixer source note is \texttt{research/proof\_fixer\_sources.md}. It records official provider pages, regulator sources, partner/platform pages, and public name-conflict screens used for this phase, including Play'n GO launch/series pages,\footnote{\url{https://www.playngo.com/games/primal-rampage}}\footnote{\url{https://www.playngo.com/posts/top-series-slots-at-play-n-go}} NetEnt and Relax math/scope benchmarks,\footnote{\url{https://netent.com/games/starburst/}}\footnote{\url{https://netent.com/games/starburst-galaxy}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}} L\&W operator pages,\footnote{\url{https://igaming.lnw.com/systems/}}\footnote{\url{https://igaming.lnw.com/portfolio/}} UKGC and ASA/CAP compliance sources,\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning}}\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-14-responsible-product-design}}\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}} and public Vaultline name-screen hits.\footnote{\url{https://vaultline.co/about-us}}\footnote{\url{https://www.vaultline.site/}}
 
 \section{Shared Story And Title System}
 
@@ -306,7 +328,7 @@ The signal reel must be readable at mobile size. The player should understand: c
 
 Concept max-win band: 1,500x to 2,500x unless later simulation proves Medium feel at a higher cap. The slim signal reel must be treated as a feature input, not a second permanent meter. The art bible must keep Ember Station as geothermal signal infrastructure and explicitly exclude gods, forge hammers, anvils, western rail, gold-train, conductor, and jackpot-wheel language.\footnote{\url{https://www.playngo.com/games/track-n\%27-gold}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}}
 
-The 2026-06-04 recheck keeps Ember as viable but requires a stronger overlap bible because current official pages already use rail, signal, train, vault, gold, Hold'n Win, and dense rail-feature language.\footnote{\url{https://www.playngo.com/games/track-n\%27-gold}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}} Ember's proof artifact must show the slim signal reel as a narrow feature input overlay tied to the Station Gauge, not as a second permanent meter.
+The 2026-06-04 and 2026-06-05 rechecks keep Ember as viable but require a stronger overlap bible because current official pages already use rail, signal, train, vault, gold, Hold'n Win, and dense rail-feature language.\footnote{\url{https://www.playngo.com/games/track-n\%27-gold}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}} Ember's proof artifact must show the slim signal reel as a narrow feature input overlay tied to the Station Gauge, not as a second permanent meter. The one-line public rule should remain close to \texttt{collect ticket -> charge station -> one rail state changes}.
 
 \subsection{Risks}
 
@@ -416,7 +438,7 @@ Pearl keys must have a direct visual promise: collect keys, open chambers. No hi
 
 Concept max-win band: 1,500x to 2,500x. Tide Exchange must read first as an underwater market hall and pressure-vault system, not a treasure-cove game. Allowed symbols include exchange bell, pressure doors, glass-dome floor, vault ledger, luminous ticker rail, and pearl-index key. Banned primary cues include mermaids, cute sea creatures, clams, pirate treasure, treasure chests, reef comedy, profit, yield, portfolio, and income-style copy.\footnote{\url{https://www.playngo.com/games/manta-mayhem}}\footnote{\url{https://www.pragmaticplay.com/en/games/fishin-reels/}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}
 
-The 2026-06-04 recheck keeps Tide Exchange as the highest originality and copy-risk title. The banned copy list now also includes returns, trade signal, market-beating, cashout, sure, due, and guaranteed unless specifically reviewed in context. The Tide proof artifact must include a title card, portrait HUD, and symbol sheet centered on exchange/vault infrastructure.\footnote{\url{https://www.relax-gaming.com/products/casino/sailsoffortune}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}
+The 2026-06-04 and 2026-06-05 rechecks keep Tide Exchange as the highest originality and copy-risk title. The banned copy list now also includes returns, trade signal, market-beating, cashout, sure, due, guaranteed, income, investment, and financial-solution framing unless specifically reviewed in context. The Tide proof artifact must include a title card, portrait HUD, and symbol sheet centered on exchange/vault infrastructure.\footnote{\url{https://www.relax-gaming.com/products/casino/sailsoffortune}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}\footnote{\url{https://www.asa.org.uk/type/non_broadcast/code_section/16.html}}
 
 \subsection{Risks}
 
@@ -471,7 +493,7 @@ The finale must work for a new player. Prior-game references are visual rewards,
 
 Concept max-win band: 2,000x to 3,000x unless all agents later approve a different Medium-volatility cap with evidence. The cameo matrix is frozen to five rows: one stamp icon, one timing point, one value source, one animation class, and one fail-safe per city. If any modifier needs more than one help-screen sentence or creates overlapping RTP outside the interaction reserve, reduce the finale to two shared modifier families plus cosmetic city stamps. The adult-code art gate bans fairy-tale castle framing, cute flower mascots, nursery palette, princess-coded copy, and mascot reactions; it allows rooftop gala, crown glasshouse, architectural vines, skyline, and formal lighting.\footnote{\url{https://netent.com/games/starburst-galaxy}}\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}}
 
-The 2026-06-04 recheck makes Crown Garden the highest tail and production-scope risk in the current set because it has the lowest base RTP, largest feature-plus-reserve share, largest interaction reserve, and five potential modifier callbacks. Medium volatility cannot be approved until the cameo matrix includes 95th and 99th percentile feature outcomes, max exposure, fail-safe behavior, and a 10-second new-player comprehension test. Feature-stack caution sources remain Starburst Galaxy and Money Train 4.\footnote{\url{https://netent.com/games/starburst-galaxy}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}}
+The 2026-06-04 and 2026-06-05 rechecks make Crown Garden the highest tail and production-scope risk in the current set because it has the lowest base RTP, largest feature-plus-reserve share, largest interaction reserve, and five potential modifier callbacks. Medium volatility cannot be approved until the cameo matrix includes 95th and 99th percentile feature outcomes, max exposure, fail-safe behavior, and a 10-second new-player comprehension test. Feature-stack caution sources remain Starburst Galaxy, Money Train 4, Chip Spin, and Cluster Tumble.\footnote{\url{https://netent.com/games/starburst-galaxy}}\footnote{\url{https://www.relax-gaming.com/products/casino/moneytrain4}}\footnote{\url{https://www.relax-gaming.com/products/casino/chipspin}}\footnote{\url{https://www.relax-gaming.com/products/casino/clustertumble}}
 
 \subsection{Risks}
 
@@ -512,7 +534,7 @@ Every title needs an underage-appeal check, especially Moon Circuit and Crown Ga
 
 Round 1 adds a stricter public-facing review requirement: names, logos, thumbnails, screenshots, descriptions, and any play-for-free promotion must be checked for under-18 appeal before external use.\footnote{\url{https://www.asa.org.uk/advice-online/betting-and-gaming-appeal-to-children.html}} Demo or free-play builds must accurately represent the corresponding rules and prize distribution unless clearly labeled as non-gameplay demonstration footage.\footnote{\url{https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-6-result-determination-for-play-for-free-games}} No source in Round 1 was recorded as \texttt{DEMO\_TESTED}.
 
-Run-002 adds that social posts, short videos, and app-store metadata must be included in the adult-code review, and that portrait HUD proofs need a responsible-gaming/session/legal reserve before operator-readiness can be claimed.\footnote{\url{https://www.asa.org.uk/resource/enforcement-notice-gambling-ads-with-strong-appeal-to-under-18s.html}}\footnote{\url{https://www.spelinspektionen.se/globalassets/dokument/engelska/guidelines-for-sifs-2022_3-and-for-chapters-1-and-4-of-lifs-2018_4-maj-2025.pdf}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}}
+Run-002 adds that social posts, short videos, and app-store metadata must be included in the adult-code review, and that portrait HUD proofs need a responsible-gaming/session/legal reserve before operator-readiness can be claimed.\footnote{\url{https://www.asa.org.uk/resource/enforcement-notice-gambling-ads-with-strong-appeal-to-under-18s.html}}\footnote{\url{https://www.spelinspektionen.se/globalassets/dokument/engelska/guidelines-for-sifs-2022_3-and-for-chapters-1-and-4-of-lifs-2018_4-maj-2025.pdf}}\footnote{\url{https://www.mga.org.mt/licensee-hub/compliance/player-protection/}} The 2026-06-05 pass adds the UKGC/CAP content-marketing sweep as an external-use gate: social, short-video, thumbnail, and app/store metadata must be reviewed before external use.\footnote{\url{https://www.gamblingcommission.gov.uk/news/article/ai-powered-content-marketing-sweep-to-protect-children}}
 
 \section{Open Flaws And Questions}
 
@@ -520,21 +542,21 @@ Run-002 adds that social posts, short videos, and app-store metadata must be inc
 \toprule
 Severity & Area & Question \\
 \midrule
-P1 & Title and lobby proof & Mobile lobby title-card tests are still needed for the Vaultline mark, city names, feature objects, and repeated Signal Key moment. \\
-P1 & Series identity and Signal Key proof & The repeated Signal Key and city-stamp play grammar still needs an identity sheet and in-reel wireframes. \\
-P1 & Math proof package & Hit-frequency targets, max-win caps, feature outcome bands, meter thresholds, max exposure, and simulation proof are still missing. \\
-P1 & Meter cycles and dependency math & Collect thresholds, progress rates, reset/carry-over behavior, completion cycles, and interaction-reserve dependency maps remain under-specified. \\
-P1 & Portrait mobile UX and pacing & Portrait HUD proofs at 360x640 and 390x844 plus pacing matrices are still missing for all five games. \\
-P1 & Public adult-code asset review & Public-facing art, copy, thumbnails, screenshots, descriptions, social posts, video clips, and app-store metadata still need formal adult-code review, especially Moon Circuit, Tide Exchange, and Crown Garden. \\
-P1 & Tide Exchange & Exchange/vault differentiation must be proven in title card, HUD, copy, and symbol sheet before approval. \\
-P1 & Crown Garden & Five cameo modifiers need a bounded matrix, tail proof, and new-player comprehension test before approval. \\
-P1 & Demo/social/free-play deployment & Deployment matrix and labeling rules are missing for demo/free-play, social-casino, video promo, app-store listing, and regulated real-money variants. \\
-P1 & Production compliance acceptance & Per-game release gates are missing for feature-buy exclusion, jackpot wording, speed-up controls, false-win treatment, current-state rules, and certification claims. \\
-P2 & Neon Harbor signature & Needs one proprietary base-game visual texture without adding a second meter. \\
-P2 & Ember Station density and art bible & Needs a portrait prototype proving the slim signal reel is not a second permanent meter. \\
-P2 & Moon Circuit tone & Needs asset/copy proof that racing cues remain adult-coded. \\
-P2 & Tide Exchange copy hygiene & Needs banned-word lint across public copy, help screens, promos, and feature names. \\
-P2 & Operator package realism & Needs a compact production checklist for localization, screenshots, rules pages, RTP labels, RG/session UI reserve, asset metadata, and jurisdiction toggles. \\
+P1 & Title and lobby proof & Artifact produced in \texttt{lobby\_title\_cards.md}, \texttt{title\_card\_concepts.md}, and \texttt{operator\_metadata.md}; pending cold audit. \\
+P1 & Series identity and Signal Key proof & Artifact produced in \texttt{concept\_source\_of\_truth.md}, \texttt{series\_identity\_sheet.md}, and \texttt{shared\_symbol\_silhouettes.md}; pending cold audit. \\
+P1 & Math proof package & Artifact produced in \texttt{math\_cards.md}, \texttt{math\_invariant\_packet.md}, and \texttt{simulation\_acceptance.md}; simulation not run; pending cold audit. \\
+P1 & Meter cycles and dependency math & Artifact produced in \texttt{meter\_dependency\_maps.md}, \texttt{math\_invariant\_packet.md}, and \texttt{simulation\_acceptance.md}; simulation not run; pending cold audit. \\
+P1 & Portrait mobile UX and pacing & Artifact produced in \texttt{portrait\_hud\_wireframes.md}, \texttt{pacing\_matrices.md}, and \texttt{comprehension\_tests.md}; pending cold audit. \\
+P1 & Public adult-code asset review & Artifact produced in \texttt{adult\_code\_signoff.md}, \texttt{title\_card\_concepts.md}, \texttt{art\_story\_bible.md}, and \texttt{naming\_safety\_gate.md}; pending cold audit. \\
+P1 & Tide Exchange & Artifact produced in \texttt{name\_conflict\_screen.md}, \texttt{art\_story\_bible.md}, \texttt{shared\_symbol\_silhouettes.md}, \texttt{title\_card\_concepts.md}, and \texttt{naming\_safety\_gate.md}; pending cold audit. \\
+P1 & Crown Garden & Artifact produced in \texttt{finale\_cameo\_matrix.md}, \texttt{comprehension\_tests.md}, \texttt{math\_cards.md}, and \texttt{simulation\_acceptance.md}; simulation not run; pending cold audit. \\
+P1 & Demo/social/free-play deployment & Artifact produced in \texttt{deployment\_matrix.md}, \texttt{adult\_code\_signoff.md}, and \texttt{release\_checklist.md}; pending cold audit. \\
+P1 & Production compliance acceptance & Artifact produced in \texttt{release\_checklist.md}, \texttt{rules\_clarity\_checklist.md}, and \texttt{naming\_safety\_gate.md}; pending cold audit. \\
+P2 & Neon Harbor signature & Supporting proof now exists; audit whether Beacon Flash/prism-buoy texture adds memory without a second meter or RTP bucket. \\
+P2 & Ember Station density and art bible & Supporting proof now exists; audit that the slim signal reel is a transient overlay tied to one Station Gauge. \\
+P2 & Moon Circuit tone & Supporting proof now exists; audit adult rooftop time-trial framing and banned youth/kart cues. \\
+P2 & Tide Exchange copy hygiene & Supporting proof now exists; audit all public/help/promo/video/social/free-play/app-store copy against the banned finance/income list. \\
+P2 & Operator package realism & Supporting proof now exists; audit localization, screenshots, rules pages, RTP/max exposure/volatility labels, RG/session UI reserve, asset metadata, and jurisdiction toggles. \\
 \bottomrule
 \end{longtable}
 
@@ -549,6 +571,8 @@ Date & Version & Change \\
 2026-06-04 & v0.4-round1 & Merged fresh six-agent Round 1 recheck: identity math cards, state-machine gates, deployment matrix, production compliance acceptance, updated source register, and tightened Ember/Tide/Crown proof requirements. \\
 2026-06-04 & v0.5-round1 & Merged run-002 six-agent Round 1 recheck: responsible-gaming/session UI reserve, social-ad enforcement source, L\&W portfolio math fields, Swedish UI/session guidance, AGCO player-risk lens, and operator-facing brand-kit note. \\
 2026-06-04 & v0.5-round2 & Completed run-002 cold audit on disk: all six Round 2 verdicts remained \texttt{NEEDS\_REVISION}, no P0 flaw or better full-series direction was found, and consolidated blockers remain 0 P0, 10 P1, and 5 P2. \\
+2026-06-05 & v0.6-round1 & Completed six-agent Round 1 research/revision run-001: all six verdicts remained \texttt{NEEDS\_REVISION}, no P0 flaw or better full-series direction was found, and added launch-page proof, content-marketing, legal-cadence, and hard social/free-play lint gates. \\
+2026-06-05 & v0.7-proof-fixer & Produced the six-agent proof-fixer artifact pack in \texttt{outputs/proof\_artifacts/latest}; kept Vaultline as \texttt{WORKING\_TRACK}, PrizeMarks as \texttt{PROPOSED}, and all P1 rows open pending cold audit. \\
 \bottomrule
 \end{longtable}
 

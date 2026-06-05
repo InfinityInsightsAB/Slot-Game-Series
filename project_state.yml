@@ -1,12 +1,13 @@
 consensus_reached: false
-review_status: round_2_cold_audit_rerun_complete
-current_series_version: v0.5-round2
-last_run_date: 2026-06-04
+review_status: proof_fixer_artifacts_produced_pending_cold_audit
+current_series_version: v0.7-proof-fixer
+last_run_date: 2026-06-05
 consecutive_clean_runs: 0
 open_p0_flaws: 0
 open_p1_flaws: 10
 open_p2_notes: 5
 latest_pdf: build/main_series.pdf
+latest_human_readout_pdf: build/human_series_readout.pdf
 rtp_target: "96.20%"
 math_status: DESIGN_TARGET_NOT_CERTIFIED
 volatility_default: Low to Medium
